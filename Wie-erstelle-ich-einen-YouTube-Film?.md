@@ -1,5 +1,5 @@
 **Inhalt**
-1. [Erstelle eine Strategie](#erstelle-eine-strategie)
+1. [Erstelle eine Strategie](#1)
 2. Stelle sicher, dass dein Video auch gefunden wird
 3. Finde Ideen und Themen
 4. YouTube Tools für Anfänger
@@ -11,4 +11,4 @@
 10. Optimieren deinen Film für YouTube
 
 
-[Erstelle eine Strategie]
+# <a name="1"></a> Erstelle eine Strategie
