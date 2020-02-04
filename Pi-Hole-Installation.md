@@ -12,7 +12,7 @@
 12. Programm [Putty](https://www.putty.org/) downloaden und installieren.
 13. Das Programm starten. Bei Hostname die notierte IP eingeben. Danach ganz unten Button "Open" drücken.
 14. Im aufploppenden Fenster als User "pi" und als Passwort "raspberry" eingeben (Achtung, bei der Passworteingabe ist die Eingabe unsichtbar).
-15. Danach zuerst alles updaten mit dem Befehl:"sudo apt-get update && apt-get upgrade && apt-get dist-upgrade" und Enter drücken.
+15. Danach zuerst alles updaten mit dem Befehl:"sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade" und Enter drücken.
 16. Wenn alles upgedatet ist, folgenden Befehl eingeben: "wget -O basic-install.sh https://install.pi-hole.net" und Enter drücken. 
 17. Danach Befehl: "sudo bash basic-install.sh" und Enter drücken (Das Pi-Hole Programm wird installiert).
 18. Bei den nun auftauchenden Bildschirmen gemäss folgender [Anleitung](https://www.smarthomebeginner.com/pi-hole-setup-guide/) "ab Punkt 4. nach den obigen beiden Befehleseingaben" vorgehen.
