@@ -13,7 +13,7 @@
 12. Standard User ist "pi", Passwort "raspberry" (Wenn englische Tastatur "raspberrz")
 
 ### Wechseln zwischen Desktop GUI und Command-Line
-1. In den Einstellungen beim Desktop GUI kann man wählen, ob man im GUI oder in den Command-Line booten will-
+1. In den Einstellungen beim Desktop GUI kann man wählen, ob man im GUI oder in den Command-Line booten will.
 2. Umgekehrt kann man in der Command-Line per Befehl "sudo raspi-config" in die Einstellungen gehen, und dort unter "Boot" Optionen den Desktop GUI Boot wieder aktivieren.
 3. Per Putty Programm gelangt man immer in die Command-Line. Wenn man auch per Fernzugriff eine Desktop GUI wünscht, muss man Folgendes installieren "sudo apt-get install xrdp". Danach mit der Windows Remotedesktop Software (welche schon standardmässig in Windows installiert ist) sich beim Raspberry einloggen.
 
@@ -24,5 +24,12 @@
 4. Drücke "Read" (Der Back Up Prozess kann sehr lange dauern!)
 5. Wenn du das Back Up irgendwann später wieder auf die SD tun willst, musst du nur im Win Disk Imager dein Back Up File auswählen und auf "write" drücken.
 
-### Wichtige Command Line Befehle
+### Coole Tools und Tipps für den GUI Desktop
+**1.Updates + Upgrades per GUI Desktop machen:** 
+Raspberry Zeichen, dann Einstellungen, dann Main Menu Editor -> Neues Menu -> Benennen z.Bsp. Updates und Upgrades -> Dann in diesem neuen Menu "neuer Eintrag", dort Name und Command Befehl eintragen (z. Bsp. sudo apt update) und ann check "Launch in Terminal" (um zu sehen, ob es irgendwelche Errors gibt). Danach kann man bequem über den Raspberry Menu Button eine generelles Updates machen. 
+**2.Alle Software auf Updates prüfen**
+Wieder auf Raspberry Zeichen, dann Einstellungen, dann Add/Remove Software -> dann dort ganz links oben auf Options, und dann auf "Auf Aktualisierung überprüfen.
+
+
+
 
