@@ -41,7 +41,18 @@ Unter Einstellungen, Main Menu Editor, dann je nach Wunsch Einträge löschen od
 Unter Einstellungen, Appearance Settings kann man Hintergrundbild ändern, Menu Bar nach unten tun, Schriftgrösse ändern, und so weiter...
 
 ### Coole Tools für den GUI Desktop
-
+**1. Büroprogramme**<br></br>
+LibreOffice (bereits installiert) -> Writer (ähnlich Word), Calc (ähnlich Excel), Impress (ähnlich Powerpoint)
+<br></br>
+Scribus (installieren über Command Line "sudo apt install scribus") -> ähnlich wie Word, aber komplexer
+<br></br>
+AbiWord (installieren über Command Line "sudo apt install abiword") -> simpler und schneller als LibreOffice
+<br></br>
+Leafpad (installieren über Command Line "sudo apt install leafpad") -> Texteditor ähnlich wie WordPad
+<br></br>
+Texmaker (installieren über Command Line "sudo apt install texmaker") -> Latex Word Editor
+<br></br><br></br>
+**1. PDF Tools**<br></br>
 
 
 
