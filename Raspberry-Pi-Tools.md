@@ -52,7 +52,8 @@ Unter Einstellungen, Appearance Settings kann man Hintergrundbild ändern, Menu 
 <br></br>
 * Texmaker (installieren über Command Line "sudo apt install texmaker") -> Latex Word Editor
 <br></br><br></br>
-**1. PDF Tools**<br></br>
+**2. PDF Tools**<br></br>
+* Qpdfview (bereits installiert) -> PDF Viewer
 
 
 
