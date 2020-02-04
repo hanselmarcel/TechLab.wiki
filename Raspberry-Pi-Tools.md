@@ -25,9 +25,9 @@
 5. Wenn du das Back Up irgendwann später wieder auf die SD tun willst, musst du nur im Win Disk Imager dein Back Up File auswählen und auf "write" drücken.
 
 ### Coole Tools und Tipps für den GUI Desktop
-**1.Updates + Upgrades per GUI Desktop machen:** 
-Raspberry Zeichen, dann Einstellungen, dann Main Menu Editor -> Neues Menu -> Benennen z.Bsp. Updates und Upgrades -> Dann in diesem neuen Menu "neuer Eintrag", dort Name und Command Befehl eintragen (z. Bsp. sudo apt update) und ann check "Launch in Terminal" (um zu sehen, ob es irgendwelche Errors gibt). Danach kann man bequem über den Raspberry Menu Button eine generelles Updates machen. 
-**2.Alle Software auf Updates prüfen**
+**Updates + Upgrades per GUI Desktop machen:**<br></br> 
+Raspberry Zeichen, dann Einstellungen, dann Main Menu Editor -> Neues Menu -> Benennen z.Bsp. Updates und Upgrades -> Dann in diesem neuen Menu "neuer Eintrag", dort Name und Command Befehl eintragen (z. Bsp. sudo apt update) und ann check "Launch in Terminal" (um zu sehen, ob es irgendwelche Errors gibt). Danach kann man bequem über den Raspberry Menu Button eine generelles Updates machen.<br></br> 
+**Alle Software auf Updates prüfen**<br></br> 
 Wieder auf Raspberry Zeichen, dann Einstellungen, dann Add/Remove Software -> dann dort ganz links oben auf Options, und dann auf "Auf Aktualisierung überprüfen.
 
 
