@@ -4,5 +4,17 @@
 3. [Raspian Buster mit Desktop](https://www.raspberrypi.org/downloads/raspbian/) Image Datei downloaden und entpacken.
 4. [Win32 Disk Manager](https://sourceforge.net/projects/win32diskimager/) auf PC downloaden, intstallieren und öffnen.
 5. Die Image Datei von Raspian Buster im Win32 Disk Maanger auswählen und auf "Write" drücken.
-6. Die Dateistruktur von der SD Karte mit dem Windows Explorer öffnen und im Hauptverzeichnis ein neues File namens ssh ohne Dateiendung erstellen.
-7. Die SD Karte aus dem PC nehmen und in der Raspberry stecken.
+6. Die SD Karte aus dem PC nehmen und in der Raspberry stecken.
+7. Bildschirm mit HDMI und Tastatur und Maus mit USB anschliessen.
+8. Raspberry an Strom anschliessen.
+9. Auf dem Desktop GUI alles konfigurieren und WLAN verbinden.
+10 Wenn Fernverbindung gewünscht, kann man SSH in den Einstellungen unter Schnittstelle anmachen.
+11. Dann per [Putty Programm](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) vom Fernrechner sich mit der Raspberry IP verbinden (Achtung! Man muss mit Fernrechner im gleichen WLAN sein wie der Raspberry).
+12. Standard User ist "pi", Passwort "raspberry" (Wenn englische Tastatur "raspberrz")
+
+### Wechseln zwischen Desktop GUI und Command-Line
+1. In den Einstellungen beim Desktop GUI kann man wählen, ob man im GUI oder in den Command-Line booten will-
+2. Umgekehrt kann man in der Command-Line per Befehl "sudo raspi-config" in die Einstellungen gehen, und dort unter "Boot" Optionen den Desktop GUI Boot wieder aktivieren.
+3. Per Putty Programm gelangt man immer in die Command-Line. Wenn man auch per Fernzugriff eine Desktop GUI wünscht, muss man Folgendes installieren "sudo apt-get install xrdp". Danach mit der Windows Remotedesktop Software (welche schon standardmässig in Windows installiert ist) sich beim Raspberry einloggen.
+
+Wichtige Command-Line Befehle
