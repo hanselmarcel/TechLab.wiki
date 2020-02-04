@@ -27,6 +27,7 @@
 ### Coole Tools und Tipps für den GUI Desktop
 **Updates + Upgrades per GUI Desktop machen:**<br></br> 
 Raspberry Zeichen, dann Einstellungen, dann Main Menu Editor -> Neues Menu -> Benennen z.Bsp. Updates und Upgrades -> Dann in diesem neuen Menu "neuer Eintrag", dort Name und Command Befehl eintragen (z. Bsp. sudo apt update) und ann check "Launch in Terminal" (um zu sehen, ob es irgendwelche Errors gibt). Danach kann man bequem über den Raspberry Menu Button eine generelles Updates machen.<br></br> 
+<br></br>
 **Alle Software auf Updates prüfen**<br></br> 
 Wieder auf Raspberry Zeichen, dann Einstellungen, dann Add/Remove Software -> dann dort ganz links oben auf Options, und dann auf "Auf Aktualisierung überprüfen.
 
