@@ -54,7 +54,32 @@ Unter Einstellungen, Appearance Settings kann man Hintergrundbild ändern, Menu 
 <br></br>
 
 **2. PDF Tools**<br></br>
-* Qpdfview (bereits installiert) -> PDF Viewer
+* Qpdfview (bereits installiert) -> Standard PDF Viewer
+<br></br>
+* Evince (installieren über Command Line "sudo apt install evince") -> Cooler PDF Viewer
+<br></br>
+* Okular (installieren über Command Line "sudo apt install okular") -> Cooler PDF Viewer mit Edit Fähigkeiten
+<br></br>
+
+**2. E-Mail**<br></br>
+* Thunderbird (installieren über Command Line "sudo apt install thunderbird") -> Wie Outlook
+<br></br>
+* Claws Mail (bereits installiert) -> Setup etwas schwierig...
+<br></br>
+
+**2. Web Browsers**<br></br>
+* Chromium (bereits installiert) -> Open Source Chrome
+<br></br>
+* Firefox (installieren über Command Line "sudo apt install firefox") -> Firefox
+<br></br>
+* Vivaldi (installieren über Command Line "cd Downloads/" -> danach
+"wget https://downloads.vivaldi.com/stable/vivaldi-stable_1.13.1008.34-1_armhf.deb" -> danach
+"sudo apt install vivaldi-stable1.13.1008.34-1armhf.deb") -> Cooler Browser, lohnt sich
+<br></br>
+* Tor Browser (installieren über Command Line "sudo apt install tor") -> Tor Browser -> wenn installiert, nur über Command-Line aufrufbar -> "chromium-browser --proxy-server=socks5://localhost:9050"
+
+
+
 
 
 
