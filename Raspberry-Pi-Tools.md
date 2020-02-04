@@ -2,7 +2,7 @@
 1. [SD Karte Formatierungstool](https://www.sdcard.org/downloads/formatter/) für Windows auf PC herunterladen und installieren.
 2. SD Karte in den PC reinstecken, Tool öffnen und SD Karte mit dem Tool formatieren (alle Warnungen bestätigen).
 3. [Raspian Buster mit Desktop](https://www.raspberrypi.org/downloads/raspbian/) Image Datei downloaden und entpacken.
-4. [Win32 Disk Manager](https://sourceforge.net/projects/win32diskimager/) auf PC downloaden, intstallieren und öffnen.
+4. [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) auf PC downloaden, intstallieren und öffnen.
 5. Die Image Datei von Raspian Buster im Win32 Disk Maanger auswählen und auf "Write" drücken.
 6. Die SD Karte aus dem PC nehmen und in der Raspberry stecken.
 7. Bildschirm mit HDMI und Tastatur und Maus mit USB anschliessen.
@@ -17,4 +17,12 @@
 2. Umgekehrt kann man in der Command-Line per Befehl "sudo raspi-config" in die Einstellungen gehen, und dort unter "Boot" Optionen den Desktop GUI Boot wieder aktivieren.
 3. Per Putty Programm gelangt man immer in die Command-Line. Wenn man auch per Fernzugriff eine Desktop GUI wünscht, muss man Folgendes installieren "sudo apt-get install xrdp". Danach mit der Windows Remotedesktop Software (welche schon standardmässig in Windows installiert ist) sich beim Raspberry einloggen.
 
-Wichtige Command-Line Befehle
+### Back Up für die SD Card
+1. SD Karte in PC einstecken.
+2. Starte Win Disk Imager Programm.
+3. Wähle Back Up Ort.
+4. Drücke "Read" (Der Back Up Prozess kann sehr lange dauern!)
+5. Wenn du das Back Up irgendwann später wieder auf die SD tun willst, musst du nur im Win Disk Imager dein Back Up File auswählen und auf "write" drücken.
+
+### Wichtige Command Line Befehle
+
