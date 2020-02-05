@@ -159,7 +159,73 @@ Unter Einstellungen, Appearance Settings kann man Hintergrundbild ändern, Menu 
 <br></br>
 * Vimdeck (installieren "sudo apt install vimdeck" -> run "vimdeck"; help "vimdeck", config -> keine) -> Präsentationen erstellen in Textformat, nachher mit Vim Editor oder MDP öffnen
 <br></br>
-* MDP (installieren "sudo apt install mdp" -> run "mdp"; help "man mdp", config -> keine) -> öffnet Markdown Präsentationen, die man zum Beispiel in Vindeck erstellt hat, man kann dann diese Präsentationen noch schön gestalten in MDP
+* MDP (installieren "sudo apt install mdp" -> run "mdp"; help "man mdp", config -> keine) -> öffnet Markdown Präsentationen, die man zum Beispiel in Vindeck erstellt hat, man kann dann diese Präsentationen noch schön gestalten in MDP<br></br>
+
+**5. Notizen Apps**<br></br>
+* Terminal Velocity (installieren "sudo pip install terminal-velocity" -> run "terminal_velocity"; config -> "~/.tvrc") -> Notizen erstellen und suchen gleichzeitig
+<br></br>
+* Emacs Org-mode (gehört zum Texteditor Emac -> Installation siehe weiter oben) -> man kann nicht nur Notizen erstellen, sondern auch To-Do Listen, etc.
+<br></br>
+
+**6. Security Apps**<br></br>
+* Pass (installieren "sudo apt install pass" -> run "pass"; help "man pass"; config -> keine) -> Passwortmanager
+<br></br>
+* rTorrent (installieren "sudo apt install rtorrent" -> run "rtorrent"; help "man rtorrent"; config -> "~/.rtorrent.rc") -> Torrent Client, nützlich für grosse Files + alternative Linux Distributions downloaden (Beispiel-Torrent Dateien gibt es unter [www.offensive-security.com/kali-linux-arm-images/](www.offensive-security.com/kali-linux-arm-images/)
+<br></br>
+
+**7. Web Browsers**<br></br>
+* Googler (installieren "sudo apt install googler" -> run "googler <keywords>"; help "man googler"; config -> keine) -> Suchen mit Google über die Command Line
+<br></br>
+* Lynx (installieren "sudo apt install lynx" -> run "lynx <URL>"; help "man lynx"; config -> "~/.lynxrc") -> Text-Webbrowser
+<br></br>
+* W3M (installieren "sudo apt install w3m" -> run "w3m <URL>"; help "man w3m"; config -> "~/.w3m/config") -> Text-Webbrowser
+<br></br>
+* ELinks (installieren "sudo apt install elinks" -> run "elinks <URL>"; help "man elinks"; config -> "~/.elinks") -> Text-Webbrowser "modernstes" Design
+<br></br>
+
+**8. IRC Chat**<br></br>
+* WeeChat (installieren "sudo apt install weechat" -> run "weechat"; help "man weechat"; config -> "~/.weechat") -> Chat Programm
+<br></br>
+* IRSSI (installieren "sudo apt install irssi" -> run "irssi"; help "man irssi"; config -> "~/.irssi/config") -> Chat Programm<br></br>
+
+**9. Social Media**<br></br>
+* Twitter (installieren "sudo pip install rainbowstream" -> run "rainbowstream"; help Hit "h" in the App; config -> ~/.rainbow_config.json) -> Twitter App
+<br></br>
+* Facebook (installieren "sudo apt install npm" danach "sudo npm install -g fb-messenger-cli") -> Facebook Messenger
+<br></br>
+
+**10. Grafik**<br></br>
+* Asciiview (installieren "sudo apt install aview" -> run "aview <filename.bmp>"; help "man aview"; config -> keine) -> Fotokonverter Bitmap zu Ascii Zeichen
+<br></br>
+* FIGlet (installieren "sudo apt install figlet" -> run "figlet <text string>"; help "man figlet"; config -> keine) -> Macht aus einem Wort ein Banner
+<br></br>
+* ImageMagick (installieren "sudo apt install imagemagick" -> run "convert image.jpg image.png" oder "display image.jpg"; help "man imagemagick"; config -> keine) -> mächtiges Bildbearbeitungsprogramm (gesamte Doku unter [www.imagemagick.org/script/command-line-processing.php](www.imagemagick.org/script/command-line-processing.php))
+<br></br>
+
+**11. Audio/ Video**<br></br>
+* MOC (installieren "sudo apt install moc" -> run "mocp"; help "man moc"; config -> "~/.moc/config") -> Musikplayer, besonders gut für Playlists
+<br></br>
+* CMUS (installieren "sudo apt install cmus" -> run "cmus"; help "man cmus"; config -> "usr/share/cmus/rc") -> Musikplayer, gut für Browsing und Abspielen von Songs
+<br></br>
+
+**12. Movie Player**<br></br>
+* MPlayer (installieren "sudo apt install mplayer" -> run "mplayer <filename>"; help "man mplayer"; config -> inside "/etc/mplayer") -> Abspielen von Filmen
+<br></br>
+
+**13. News**<br></br>
+* Instantnews (installieren "sudo pip install instantnews" -> run "instantnews"; help "man instantnews"; config -> keine) -> Alle News von der News API, man benötigt einen freien API key [https://newsapi.org/](https://newsapi.org/)
+<br></br>
+* Haxor News (installieren "sudo pip install haxor-news" -> run "hn <command>" -> z. Bsp "hn top" für Top News und dann wenn News interessant "hn view <Nummer>"; help "hn --help"; config -> inside "~/.haxornewsconfig") -> Fun News Programm mit Hacker und Nerd News
+<br></br>
+* Newsboat (installieren "sudo apt install newsboat" -> run "newsboat"; help "man newsboat"; config -> "~/.config/newsboat/config") -> RSS News Reader
+<br></br>
+
+**14. Wetter**<br></br>
+* Finger (installieren "sudo apt finger" -> run "finger city@graph.no" (city mit Name der Stadt ersetzen) oder auch "curl wttr.in/your_location") -> Wetter App
+<br></br>
+* Ansiweather (installieren "sudo apt install ansiweather" -> run "ansiweather -l city -u imperial -f 3 -s true"; help "man ansiweather"; config -> "~/.ansiweatherrc") -> Wetter App
+<br></br>
+
 
 
 
