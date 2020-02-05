@@ -241,7 +241,8 @@ Unter Einstellungen, Appearance Settings kann man Hintergrundbild ändern, Menu 
 <br></br>
 
 
-
+Quellen für alles:
+_"Computer with the Raspberry Pi- Command Line and GUI Linux", von Brian Schell, 2019, Apress Verlag._
 
 
 
