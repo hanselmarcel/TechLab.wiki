@@ -157,7 +157,7 @@ Unter Einstellungen, Appearance Settings kann man Hintergrundbild ändern, Menu 
 **4. "Eine Art" Office Apps**<br></br>
 * SC (installieren "sudo apt install sc" -> run "sc"; help "man sc", config "~/.scrc") -> Wie Excel in Command Line
 <br></br>
-* Vimdeck (installieren "sudo apt install vimdeck" -> run "vimdeck"; help "vimdeck", config -> keine) -> Präsentationen erstellen in Textformat, nachher mit Vim Editor oder MDP öffnen
+* Vimdeck (installieren "sudo gem install vimdeck" (wenn das nicht geht, dann nur "gem install vimdeck" -> run "vimdeck"; help "vimdeck", config -> keine) -> Präsentationen erstellen in Textformat, nachher mit Vim Editor oder MDP öffnen
 <br></br>
 * MDP (installieren "sudo apt install mdp" -> run "mdp"; help "man mdp", config -> keine) -> öffnet Markdown Präsentationen, die man zum Beispiel in Vindeck erstellt hat, man kann dann diese Präsentationen noch schön gestalten in MDP<br></br>
 
