@@ -31,7 +31,14 @@
 * "shutdown" -> herunterfahren
 * "ls" -> Listet alle Dateien im momentanen Ordner auf (Parameter -> "-l" = langes Format; "-a" = versteckte Dateien; "-R" = zeigt Dateien in allen Unterordnern; "-d" = Informationen über den Ordner; "-t" = Sortieren der Dateien nach Bearbeitungsdatum; "-h" = Grösse der Dateien
 * "cd" -> Sich in den Ordnern bewegen ("cd home/..."; "cd /" = Rootordner; "cd ~" = Home Ordner; "cd.." = Ordner oberhalb)
- 
+* "mkdir ..." -> Erstelle Ordner namens ...
+* "rmdir ..." -> löscht Ordner
+* "tree ~/Downloads" -> zeigt Ordnerstruktur vom Ordner Downloads
+* "rm beispiel.txt" -> lösche File beispiel.txt (Parameter -> mit * = lösche alles im Ordner; "-r" = lösche auch alles in den Unterordnern; "-rf" = lösche auch alles in den Unterordnern, aber ohne Warnmeldungen)
+* "sudo chown filename.txt hans" -> Wechsle Dateibesitzer zu hans (Nützlich wenn mehrere den Pi nutzen, denn nur so kann man das File dann auch bearbeiten oder löschen, wenn es eine andere Benutzer erstellt hat)
+* "cp ordner/textfile.txt ordner/temp" -> Kopiere die Datei textfile.txt zum Ordner ordner/temp
+* "mv" -> wie cp, aber löscht die Ursprungsdatei
+* "man appname" -> Benutzerhandbuch der App appname
 
 ### Coole Tipps für den GUI Desktop
 **Updates + Upgrades per GUI Desktop machen:**<br></br> 
