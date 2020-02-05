@@ -226,6 +226,19 @@ Unter Einstellungen, Appearance Settings kann man Hintergrundbild ändern, Menu 
 * Ansiweather (installieren "sudo apt install ansiweather" -> run "ansiweather -l city -u imperial -f 3 -s true"; help "man ansiweather"; config -> "~/.ansiweatherrc") -> Wetter App
 <br></br>
 
+**14. E-Books**<br></br>
+* EPUB Documents (installieren "sudo pip3 install git+https://github.com/wustho/epr.git" -> run "epr <filename.epub>"; help "epr --help"; config -> keine) -> EPub Format Reader
+<br></br>
+
+**15. Task Management**<br></br>
+* Cal (bereits vorinstalliert -> run "cal") -> Kalender
+<br></br>
+* Calcurse (installieren "sudo apt install calcurse" -> run "calcurse"; help "man calcurse"; config -> "~/.calcurse) -> Taskmanager, Kalender, Scheduler, etc.
+<br></br>
+
+**16. Spiele**<br></br>
+* DOSBox (installieren "sudo apt install dosbox" -> für Spiele und Weiteres siehe unter [http://dosbox.com](http://dosbox.com))
+<br></br>
 
 
 
