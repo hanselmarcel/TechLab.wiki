@@ -61,13 +61,13 @@ Unter Einstellungen, Appearance Settings kann man Hintergrundbild ändern, Menu 
 * Okular (installieren über Command Line "sudo apt install okular") -> Cooler PDF Viewer mit Edit Fähigkeiten
 <br></br>
 
-**2. E-Mail**<br></br>
+**3. E-Mail**<br></br>
 * Thunderbird (installieren über Command Line "sudo apt install thunderbird") -> Wie Outlook
 <br></br>
 * Claws Mail (bereits installiert) -> Setup etwas schwierig...
 <br></br>
 
-**2. Web Browsers**<br></br>
+**4. Web Browsers**<br></br>
 * Chromium (bereits installiert) -> Open Source Chrome
 <br></br>
 * Firefox (installieren über Command Line "sudo apt install firefox") -> Firefox
@@ -77,6 +77,37 @@ Unter Einstellungen, Appearance Settings kann man Hintergrundbild ändern, Menu 
 "sudo apt install vivaldi-stable1.13.1008.34-1armhf.deb") -> Cooler Browser, lohnt sich
 <br></br>
 * Tor Browser (installieren über Command Line "sudo apt install tor") -> Tor Browser -> wenn installiert, nur über Command-Line aufrufbar -> "chromium-browser --proxy-server=socks5://localhost:9050"
+<br></br>
+
+**5. Notiz Apps**<br></br>
+* GNote (installieren über Command Line "sudo apt install gnote") -> Super simple Notizen-App
+<br></br>
+* Zim (installieren über Command Line "sudo apt install zim") -> Desktop Wiki
+<br></br>
+* Cherrytree (installieren über Command Line "cd Downloads/" -> danach
+"wget https://www.giuspen.com/software/cherrytree_0.38.8-0_all.deb" -> danach
+"sudo apt install ./cherrytree_0.38.8-0_all.deb") -> Auch Wiki Software, aber viel moderner als Zim
+<br></br>
+
+**6. Audio/ Video**<br></br>
+* Audacity (installieren über Command Line "sudo apt install audacity") -> Sound Editor (Achtung! nur auf Raspberry 4 schnell genung)
+<br></br>
+* Kdenlive (installieren über Command Line "sudo apt install breeze-icon-theme", danach "sudo apt install kdenlive) -> Sound Editor (Achtung! sehr rechenintensiv, sogar auf Raspberry 4 nicht schnell genung)
+<br></br>
+* VLC (bereits vorinstalliert) -> Videoplayer (4K Videos nur Raspberry 4)
+<br></br>
+* Amarok (installieren über Command Line "sudo apt install amarok) -> MP3 Player
+<br></br>
+* Celementine (installieren über Command Line "sudo apt install clementine) -> Wie iTunes
+<br></br>
+
+**6. Grafik**<br></br>
+* Gimp (installieren über Command Line "sudo apt install gimp) -> umfangreiches Grafikprogramm
+<br></br>
+* Inkscape (installieren über Command Line "sudo apt install inkscape) -> für Vektorgrafiken (SVG)
+<br></br>
+
+**6. File Management**<br></br>
 
 
 
