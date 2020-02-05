@@ -24,6 +24,15 @@
 4. Drücke "Read" (Der Back Up Prozess kann sehr lange dauern!)
 5. Wenn du das Back Up irgendwann später wieder auf die SD tun willst, musst du nur im Win Disk Imager dein Back Up File auswählen und auf "write" drücken.
 
+### Wichtige Command Line Befehle
+* "clear" -> leert den Bildschirm
+* "exit" -> beende die Session
+* "reboot" -> neustarten
+* "shutdown" -> herunterfahren
+* "ls" -> Listet alle Dateien im momentanen Ordner auf (Parameter -> "-l" = langes Format; "-a" = versteckte Dateien; "-R" = zeigt Dateien in allen Unterordnern; "-d" = Informationen über den Ordner; "-t" = Sortieren der Dateien nach Bearbeitungsdatum; "-h" = Grösse der Dateien
+* "cd" -> Sich in den Ordnern bewegen ("cd home/..."; "cd /" = Rootordner; "cd ~" = Home Ordner; "cd.." = Ordner oberhalb)
+ 
+
 ### Coole Tipps für den GUI Desktop
 **Updates + Upgrades per GUI Desktop machen:**<br></br> 
 Raspberry Zeichen, dann Einstellungen, dann Main Menu Editor -> Neues Menu -> Benennen z.Bsp. Updates und Upgrades -> Dann in diesem neuen Menu "neuer Eintrag", dort Name und Command Befehl eintragen (z. Bsp. sudo apt update) und ann check "Launch in Terminal" (um zu sehen, ob es irgendwelche Errors gibt). Danach kann man bequem über den Raspberry Menu Button eine generelles Updates machen.<br></br> 
