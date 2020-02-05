@@ -108,26 +108,60 @@ Unter Einstellungen, Appearance Settings kann man Hintergrundbild ändern, Menu 
 **6. Audio/ Video**<br></br>
 * Audacity (installieren über Command Line "sudo apt install audacity") -> Sound Editor (Achtung! nur auf Raspberry 4 schnell genung)
 <br></br>
-* Kdenlive (installieren über Command Line "sudo apt install breeze-icon-theme", danach "sudo apt install kdenlive) -> Sound Editor (Achtung! sehr rechenintensiv, sogar auf Raspberry 4 nicht schnell genung)
+* Kdenlive (installieren über Command Line "sudo apt install breeze-icon-theme", danach "sudo apt install kdenlive") -> Sound Editor (Achtung! sehr rechenintensiv, sogar auf Raspberry 4 nicht schnell genung)
 <br></br>
 * VLC (bereits vorinstalliert) -> Videoplayer (4K Videos nur Raspberry 4)
 <br></br>
-* Amarok (installieren über Command Line "sudo apt install amarok) -> MP3 Player
+* Amarok (installieren über Command Line "sudo apt install amarok") -> MP3 Player
 <br></br>
-* Celementine (installieren über Command Line "sudo apt install clementine) -> Wie iTunes
+* Celementine (installieren über Command Line "sudo apt install clementine") -> Wie iTunes
 <br></br>
 
 **7. Grafik**<br></br>
-* Gimp (installieren über Command Line "sudo apt install gimp) -> umfangreiches Grafikprogramm
+* Gimp (installieren über Command Line "sudo apt install gimp") -> umfangreiches Grafikprogramm
 <br></br>
-* Inkscape (installieren über Command Line "sudo apt install inkscape) -> für Vektorgrafiken (SVG)
+* Inkscape (installieren über Command Line "sudo apt install inkscape") -> für Vektorgrafiken (SVG)
 <br></br>
 
 **8. File Management**<br></br>
-* FileZilla (installieren über Command Line "sudo apt install filezilla) -> für FTP Manager
+* FileZilla (installieren über Command Line "sudo apt install filezilla") -> für FTP Manager
 <br></br>
-* Deluge (installieren über Command Line "sudo apt install deluge) -> BitTorrent
+* Deluge (installieren über Command Line "sudo apt install deluge") -> BitTorrent
 <br></br>
+
+### Coole Tools für die Command Line
+**1. Command Line Helper**<br></br>
+* Tmux (installieren "sudo apt install tmux" -> run "tmux"; help "man tmux", config "~/.tmux.conf" -> Wichtige Tastenkombination CTRL+B %, CTRL+B ") -> Mehrere Fenster
+<br></br>
+* Terminator (installieren "sudo apt install terminator" -> run "tmux"; help "man tmux", config "~/.tmux.conf") -> Ersatz für Linux Terminal
+<br></br>
+* Ranger (installieren "sudo apt install ranger" -> run "ranger"; help "man ranger", config "~/.config/ranger/") -> Datei Manager
+<br></br>
+
+**2. Datei Editoren**<br></br>
+* Nano (ist schon installiert -> run "nano filename"; help "man nano", config "~/.nanrc") -> Dateien editieren
+<br></br>
+* Vim (installieren "sudo apt install vim" -> run "vim filename"; help "man vim", config "~/.vmrc") -> Texteditor
+<br></br>
+* Emacs (installieren "sudo apt install emacs25" -> run "emacs filename"; help "man emacs", config "~/.emacs") -> Texteditor
+<br></br>
+* WordGrinder (installieren "sudo apt install wordgrinder" -> run "wordgrinder"; help "man wordgrinder", config "~/.wordgrinder.lua") -> Dateieditor eher wie WordPad
+<br></br>
+
+**3. E-Mail**<br></br>
+* Mutt (installieren "sudo apt install mutt" -> run "mutt"; help "man mutt", config "~/.muttrc") -> E-Mail Client (speichert Passwörter aber in einem File in Klartext!)
+<br></br>
+* Alpine (installieren "sudo apt install alpine" -> run "alpine"; help "man alpine", config "~/.pinerc") -> E-Mail Client (speichert Passwörter encrypted), ist aber etwas schwieriger zu bedienen als Mutt
+<br></br>
+
+**4. "Eine Art" Office Apps**<br></br>
+* SC (installieren "sudo apt install sc" -> run "sc"; help "man sc", config "~/.scrc") -> Wie Excel in Command Line
+<br></br>
+* Vimdeck (installieren "sudo apt install vimdeck" -> run "vimdeck"; help "vimdeck", config -> keine) -> Präsentationen erstellen in Textformat, nachher mit Vim Editor oder MDP öffnen
+<br></br>
+* MDP (installieren "sudo apt install mdp" -> run "mdp"; help "man mdp", config -> keine) -> öffnet Markdown Präsentationen, die man zum Beispiel in Vindeck erstellt hat, man kann dann diese Präsentationen noch schön gestalten in MDP
+
+
 
 
 
