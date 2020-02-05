@@ -101,13 +101,17 @@ Unter Einstellungen, Appearance Settings kann man Hintergrundbild ändern, Menu 
 * Celementine (installieren über Command Line "sudo apt install clementine) -> Wie iTunes
 <br></br>
 
-**6. Grafik**<br></br>
+**7. Grafik**<br></br>
 * Gimp (installieren über Command Line "sudo apt install gimp) -> umfangreiches Grafikprogramm
 <br></br>
 * Inkscape (installieren über Command Line "sudo apt install inkscape) -> für Vektorgrafiken (SVG)
 <br></br>
 
-**6. File Management**<br></br>
+**8. File Management**<br></br>
+* FileZilla (installieren über Command Line "sudo apt install filezilla) -> für FTP Manager
+<br></br>
+* Deluge (installieren über Command Line "sudo apt install deluge) -> BitTorrent
+<br></br>
 
 
 
