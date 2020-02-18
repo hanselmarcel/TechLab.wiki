@@ -11,7 +11,7 @@
 * [Component References](http://ai2.appinventor.mit.edu/reference/components/)
 * [Datenbank Integration](http://www.appinventor.org/assets/pdf/ch22Databases.pdf)
 
-**Quiz erstelln**
+**Quiz erstellen**
 * [Quiz Basic Tutorial](http://appinventor.mit.edu/explore/ai2/quizme)
 * [Extended Quiz App Tutorial](https://appinventor.mit.edu/explore/ai2/makequiztakequiz)
 
