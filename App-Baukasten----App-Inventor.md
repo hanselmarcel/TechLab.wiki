@@ -22,4 +22,4 @@
 * [Youtube Playlist](https://www.youtube.com/playlist?list=PL_VBOWi_XXBkAjtJLYdyitC8aWQ0XtRdJ)
 
 **Gutes Buch mit vielen Beispielen**
-[App Inventor 2 Book](http://www.appinventor.org/book2)
+* [App Inventor 2 Book](http://www.appinventor.org/book2)
