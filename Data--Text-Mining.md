@@ -26,7 +26,14 @@
 * [Apriori Algorithmus](https://www.youtube.com/watch?v=WGlMlS_Yydk)
 * [ECLAT Algorithmus](https://www.youtube.com/watch?v=oBiq8cMkTCU&t=229s)
 * Frequent-Pattern Growth Algorithmus + RapidMiner Beispiel Kapitel 6.3.2.
-### Assoziation
+### Clustering
+* [K-Means](https://www.youtube.com/watch?v=4b5d3muPQmA&t=381s) + RapidMiner Beispiel Kapitel 7.1.2.
+* [DBSCAN](https://www.youtube.com/watch?v=sJQHz97sCZ0) + RapidMiner Beispiel Kapitel 7.2.2.
+* [Self-Organizing Maps](https://www.youtube.com/watch?v=HKj2ASG0DKQ) + RapidMiner Beispiel Kapitel 7.3.2.
+### Text Mining
+[TF-IDF](https://www.youtube.com/watch?v=z9myrLOF_1M) 
+
+
 
 
 
