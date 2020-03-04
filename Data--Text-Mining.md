@@ -19,6 +19,17 @@
 * [Neuronales Netzwerk](https://www.youtube.com/watch?v=bfmFfD2RIcg) + RapidMiner Beispiel Kapitel 4.5.2.
 * [Suppport Vector Machine](https://www.youtube.com/watch?v=efR1C6CvhmE) + RapidMiner Beispiel Kapitel 4.6.2.
 * [Random Forest](https://www.youtube.com/watch?v=J4Wdy0Wc_xQ) + RapidMiner Beispiel Kapitel 4.7.3. ab Seite 160
+### Regression
+* [Lineare Regression](https://www.youtube.com/watch?v=nk2CQITm_eo) + RapidMiner Beispiel Kapitel 5.1.2
+* [Logistische Regression](https://www.youtube.com/watch?v=yIYKR4sgzI8) + RapidMiner Beispiel Kapitel 5.2.2
+### Assoziation
+* [Apriori Algorithmus](https://www.youtube.com/watch?v=WGlMlS_Yydk)
+* [ECLAT Algorithmus](https://www.youtube.com/watch?v=oBiq8cMkTCU&t=229s)
+* Frequent-Pattern Growth Algorithmus + RapidMiner Beispiel Kapitel 6.3.2.
+### Assoziation
+
+
+
 
 
 
