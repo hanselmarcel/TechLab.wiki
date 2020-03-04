@@ -10,9 +10,10 @@
 * [Start Tutorial](https://docs.rapidminer.com/latest/studio/getting-started/)
 
 ### Data Mining Methoden
-1. Datenexploration
+## Datenexploration
 -> Buch Kapitel 3
-2. Klassifikation
+## Klassifikation
+*
  
 
 
