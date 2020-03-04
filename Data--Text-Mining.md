@@ -1,19 +1,27 @@
-### Gutes Buch
+## Gutes Buch
 * Data Science: Concepts and Practice; Vijay Kotu (2. Auflage) 
 <br></br>
 -> [Link zum PDF](http://asolanki.co.in/wp-content/uploads/2019/04/Data-Science-Concepts-and-Practice-2nd-Edition-3.pdf)
 <br></br>
 -> [Link zu den RapidMiner Dateien](http://www.introdatascience.com/download.html) 
 
-### RapidMiner
+## RapidMiner
 * [Download Link](https://my.rapidminer.com/nexus/account/index.html#downloads)
 * [Start Tutorial](https://docs.rapidminer.com/latest/studio/getting-started/)
 
-### Data Mining Methoden
-## Datenexploration
+## Data Mining Methoden
+### Datenexploration
 -> Buch Kapitel 3
-## Klassifikation
-*
+### Klassifikation
+* [Entscheidungsbäume](https://www.youtube.com/watch?v=7VeUPuFGJHk&t=37s) + RapidMiner Beispiel Kapitel 4.1.2.
+* [K-Nearest Neighbors](https://www.youtube.com/watch?v=HVXime0nQeI) + RapidMiner Beispiel Kapitel 4.3.2.
+* [Naïve Bayes Klassifikator](https://www.youtube.com/watch?v=CPqOCI0ahss) + RapidMiner Beispiel Kapitel 4.4.2.
+* [Neuronales Netzwerk](https://www.youtube.com/watch?v=bfmFfD2RIcg) + RapidMiner Beispiel Kapitel 4.5.2.
+* [Suppport Vector Machine](https://www.youtube.com/watch?v=efR1C6CvhmE) + RapidMiner Beispiel Kapitel 4.6.2.
+* [Random Forest](https://www.youtube.com/watch?v=J4Wdy0Wc_xQ) + RapidMiner Beispiel Kapitel 4.7.3. ab Seite 160
+
+
+
  
 
 
