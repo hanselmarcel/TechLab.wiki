@@ -31,7 +31,7 @@
 * [DBSCAN](https://www.youtube.com/watch?v=sJQHz97sCZ0) + RapidMiner Beispiel Kapitel 7.2.2.
 * [Self-Organizing Maps](https://www.youtube.com/watch?v=HKj2ASG0DKQ) + RapidMiner Beispiel Kapitel 7.3.2.
 ### Text Mining
-[TF-IDF](https://www.youtube.com/watch?v=z9myrLOF_1M) 
+* [TF-IDF](https://www.youtube.com/watch?v=z9myrLOF_1M) 
 
 
 
