@@ -32,6 +32,8 @@
 * [Self-Organizing Maps](https://www.youtube.com/watch?v=HKj2ASG0DKQ) + RapidMiner Beispiel Kapitel 7.3.2.
 ### Text Mining
 * [TF-IDF](https://www.youtube.com/watch?v=z9myrLOF_1M) 
+* [Sentimentsanalyse](https://de.wikipedia.org/wiki/Sentiment_Detection) + [Rapidminer](https://www.youtube.com/watch?v=0TnDW87nt58)
+
 
 
 
