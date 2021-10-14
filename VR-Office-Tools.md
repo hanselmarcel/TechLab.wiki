@@ -1,4 +1,4 @@
-# VR Offcice
+# VR Office
 * Immersed -> https://immersed.com/
 * vSpatial -> https://www.vspatial.com/
 * Virtual Desktop -> https://www.vrdesktop.net/
