@@ -1,13 +1,13 @@
 ## Links AI Tools
 * ### [Personal.ai](https://www.personal.ai/)
 
-**Description: **
-AI App, wo man sogenannte Memory Stack erfassen kann. Memory Stacks sind eigentlich nichts weiter als kurze Notizen, die man erfasst. Man kann diese Memory Stacks entweder per Schrift, Stimme oder per Clipboard erfassen. Nachdem man 1000 solcher Stacks erfasst hat, kann man die AI damit trainieren lassen.
+**Description**
+* AI App, wo man sogenannte Memory Stack erfassen kann. Memory Stacks sind eigentlich nichts weiter als kurze Notizen, die man erfasst. Man kann diese Memory Stacks entweder per Schrift, Stimme oder per Clipboard erfassen. Nachdem man 1000 solcher Stacks erfasst hat, kann man die AI damit trainieren lassen.
 
-**Good: **
+**Good**
 * Wenig. Die App funktioniert noch hinten und vorne nicht so wie angepriesen.
 
-**Bad: **
+**Bad**
 * Die Erfassung der Memory Stacks per Stimme funktioniert nicht reliabel. Manchmal nimmt die App was auf, manchmal nicht.
 * Memory Blocks grosser als ca. 400 Zeichen teilt die App in mehrere Blöcke auf und "zerschneidet" so die Message in mehrere Schnipsel
 * Man kann die Memory Stacks nur einzeln löschen
