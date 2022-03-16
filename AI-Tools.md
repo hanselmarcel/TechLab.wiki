@@ -15,5 +15,17 @@
 * Man kann per Clipboard keine URLS kopieren und die Clipboard Funktion geht nur per Desktop App
 * Es gibt keine Smartphone App, nur Web- und Desktop.
 
-* 
+* ### [Siri](https://www.apple.com/de/siri/)
+* ### [Cortana](https://support.microsoft.com/de-de/topic/was-ist-cortana-953e648d-5668-e017-1341-7f26f7d0f825)
+* ### [Google Assistant](https://play.google.com/store/apps/details?id=com.google.android.apps.googleassistant&hl=de_CH&gl=US)
+* ### [Alexa](https://play.google.com/store/apps/details?id=com.amazon.dee.app&hl=de_CH&gl=US)
+* ### [Databot](https://www.databot-app.com/)
+* ### [Hound](https://www.soundhound.com/hound)
+* ### [Recall](https://www.recall.wiki/)
+* ### [Bixby](https://www.samsung.com/ch/apps/bixby/)
+* ### [Robin](http://www.robingets.me/)
+* ### [Jarvis](https://play.google.com/store/apps/details?id=com.pa.gs.ai&hl=de_CH&gl=US)
+* ### [Extreme](https://play.google.com/store/apps/details?id=com.multiverse.jarvis&hl=de_CH&gl=US)
+* ### [Human Cosmos](https://apps.apple.com/ru/app/human-cosmos/id1530610814?ref=producthunt&at=1000l6eA)
+* ### [Youper](https://www.youper.ai/)
 
