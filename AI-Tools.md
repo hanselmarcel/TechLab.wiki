@@ -29,3 +29,9 @@
 * ### [Human Cosmos](https://apps.apple.com/ru/app/human-cosmos/id1530610814?ref=producthunt&at=1000l6eA)
 * ### [Youper](https://www.youper.ai/)
 
+- Microsoft To Do
+- Trello
+- Notion
+- MyMind
+
+
