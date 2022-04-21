@@ -1,4 +1,4 @@
-Python Tutorials:
+***Python Tutorials:
 
 * [Buch "Python Programming for Arduino"](https://github.com/hanselmarcel/TechLab/files/8528281/Python.Programming.for.Arduino.pdf)
 
@@ -8,7 +8,7 @@ Python Tutorials:
 
 * [Tutorial 3 Python with Arduino](https://www.pythonforthelab.com/blog/how-control-arduino-computer-using-python/)
 
-Installation Stuff:
+***Installation Stuff:
 
 * [Python Download](https://www.python.org/downloads/)
 
@@ -20,7 +20,7 @@ Installation Stuff:
 
 * [Arduino Python API](https://pypi.org/project/arduino-python3/)
 
-MicroPython/CircuitPython Arduino Nano RP2040:
+***MicroPython/CircuitPython Arduino Nano RP2040:
 
 * [MicroPython Download und Installation](https://micropython.org/)
 
