@@ -24,6 +24,8 @@
 
 * [MicroPython Download und Installation](https://micropython.org/)
 
+* [Thonny Editor](https://thonny.org/)
+
 * [Arduino RP2040 Python Installation](https://docs.arduino.cc/tutorials/nano-rp2040-connect/rp2040-python-api)
 
 * [Arduino RP2040 Blynk Script](https://docs.arduino.cc/tutorials/nano-rp2040-connect/rp2040-openmv-setup)
