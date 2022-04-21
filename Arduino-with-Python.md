@@ -1,3 +1,6 @@
+TechLab Link:
+* [https://github.com/hanselmarcel/TechLab/wiki/Arduino-with-Python](https://github.com/hanselmarcel/TechLab/wiki/Arduino-with-Python)
+
 ### Python Tutorials:
 
 * [Buch "Python Programming for Arduino"](https://github.com/hanselmarcel/TechLab/files/8528281/Python.Programming.for.Arduino.pdf)
