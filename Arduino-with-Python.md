@@ -31,7 +31,7 @@ TechLab Link:
 
 * [Arduino RP2040 Python Installation](https://docs.arduino.cc/tutorials/nano-rp2040-connect/rp2040-python-api)
 
-* [Arduino RP2040 Blynk Script](https://docs.arduino.cc/tutorials/nano-rp2040-connect/rp2040-openmv-setup)
+* [Arduino RP2040 Blink Script](https://docs.arduino.cc/tutorials/nano-rp2040-connect/rp2040-openmv-setup)
 
 * [CircuitPython on the Arduino Nano RP2040 Connect](https://learn.adafruit.com/circuitpython-on-the-arduino-nano-rp2040-connect)
 
