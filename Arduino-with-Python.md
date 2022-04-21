@@ -2,9 +2,9 @@
 
 * [Buch "Python Programming for Arduino"](https://github.com/hanselmarcel/TechLab/files/8528281/Python.Programming.for.Arduino.pdf)
 
-* [Tutorial 1 Python with Arduino](https://create.arduino.cc/projecthub/smart-tech/programming-arduino-using-python-f3d2c0)
+* [Tutorial 1 Python with Arduino](https://realpython.com/arduino-python/)
 
-* [Tutorial 2 Python with Arduino](https://realpython.com/arduino-python/)
+* [Tutorial 2 Python with Arduino](https://create.arduino.cc/projecthub/smart-tech/programming-arduino-using-python-f3d2c0)
 
 * [Tutorial 3 Python with Arduino](https://www.pythonforthelab.com/blog/how-control-arduino-computer-using-python/)
 
