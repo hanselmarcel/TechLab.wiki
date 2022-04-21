@@ -20,9 +20,9 @@ Installation Stuff:
 
 * [Arduino Python API](https://pypi.org/project/arduino-python3/)
 
-Micropython:
+MicroPython/CircuitPython Arduino Nano RP2040:
 
-* [Micropython Download und Installation](https://micropython.org/)
+* [MicroPython Download und Installation](https://micropython.org/)
 
 * [Arduino RP2040 Python Installation](https://docs.arduino.cc/tutorials/nano-rp2040-connect/rp2040-python-api)
 
