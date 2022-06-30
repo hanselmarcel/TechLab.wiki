@@ -4,6 +4,7 @@
 
 ### Grundlegendes:
 
+* [Wie es funktioniert?](https://www.online-tech-tips.com/gaming/how-oculus-quest-hand-tracking-technology-works/)
 * [Setup & Grundlegende Bedienung in Menus](https://www.makeuseof.com/how-to-use-hand-tracking-oculus-quest/)
 * [Vergleich Handtracking 1.0/2.0](https://mixed.de/meta-quest-2-handtracking-bekommt-grosses-qualitaets-upgrade/)
 
@@ -15,6 +16,6 @@
 * [Unplugged: Air Guitar](https://www.oculus.com/experiences/quest/4714094898617280?utm_source=www.google.com&utm_medium=oculusredirect)
 * [Cubism](https://www.oculus.com/experiences/quest/2264524423619421/)
 * [Star Tenders](https://www.oculus.com/experiences/quest/3671539682885620)
-* [VRtuos](https://www.oculus.com/experiences/quest/3827275690649134/)
+* [VRtuos](https://www.oculus.com/experiences/quest/3827275690649134/) OR [PianoVision](https://www.pianovision.app/)
 * [The Curious Tale of the Stolen Pets](https://www.oculus.com/experiences/quest/2439217169469931)
 
