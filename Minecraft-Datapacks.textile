@@ -1,0 +1,18 @@
+Links:
+* "Minecraft Wiki Deutsch":https://minecraft.fandom.com/de/wiki/Datenpaket
+* "Minecraft Wiki Englisch":https://minecraft.fandom.com/wiki/Data_pack
+
+Datenpaket Grundstruktur erstellen:
+# Im Ordner ".minecraft/saves/_Weltname_/datapacks" neuer Datenpaket Ordner benennen
+# Innerhalb dieses Ordners eine neue Datei erstellen mit Namen "pack.meta" und folgendem Inhalt (wobei pack_format Nummer je nach Minecraft Version anders ist:
+<pre><code>{
+  "pack": {
+    "pack_format": 8,
+    "description": "Mein Datenpaket"
+  }
+}</code></pre>
+# Innerhalb des Datenpaket Ordners einen neuen Ordner namens "data" erstellen
+# Dann kann man innerhalb dieses "data" Ordners seine eigenen Namensräume (= weitere Ordner) erstellen, z. Bsp. "wetter" mit allen Funktionen, die was mit dem Verändern des Wetters zu tun haben
+# Innerhalb des "wetter" Ordners muss dann noch ein Ordner "functions" sein, worin dann alle eigenen Funktionen sind.
+# In diesen "funtions" Ordner kommen dann die eigenen Funktionen mit der Endung .mcfunction, z. Bsp. "donner.mcfunction", mit Befehlen darin, die Donner erzeugen
+# Der gesammte Verzeichnispfad würde dann so lauten: ".minecraft/saves/_Weltname_/datapacks/data/wetter/functions/donner.mcfunction"
