@@ -1,8 +1,8 @@
-Links:
+**Links:**
 * "Minecraft Wiki Deutsch":https://minecraft.fandom.com/de/wiki/Datenpaket
 * "Minecraft Wiki Englisch":https://minecraft.fandom.com/wiki/Data_pack
 
-Datenpaket Grundstruktur erstellen:
+**Datenpaket Grundstruktur erstellen:**
 # Im Ordner ".minecraft/saves/_Weltname_/datapacks" neuer Datenpaket Ordner benennen
 # Innerhalb dieses Ordners eine neue Datei erstellen mit Namen "pack.meta" und folgendem Inhalt (wobei pack_format Nummer je nach Minecraft Version anders ist:
 <pre><code>{
@@ -17,3 +17,16 @@ Datenpaket Grundstruktur erstellen:
 # In diesen "funtions" Ordner kommen dann die eigenen Funktionen mit der Endung .mcfunction, z. Bsp. "donner.mcfunction", mit Befehlen darin, die Donner erzeugen
 # Der gesammte Verzeichnispfad würde dann so lauten: ".minecraft/saves/_Weltname_/datapacks/data/wetter/functions/donner.mcfunction"
 # Ein Template kann hier runtergeladen werden -> "Datenpaket Template":https://github.com/hanselmarcel/TechLab/blob/master/Weltname.zip
+
+**Funktionen:**
+* "Minecraft Wiki zu den Funktionen":https://minecraft.fandom.com/de/wiki/Funktion
+* Eine eigen erstellte Minecraft Datenpaket-Funktion ist ein Textfile und hat immer die Endung ".mcfunction"
+* Innerhalb dieses Textfiles (zu Öffnen mit einem Texteditor wie z. Bsp. "Notepad++":https://notepad-plus-plus.org/downloads/) können dann die "Befehle":https://minecraft.fandom.com/de/wiki/Befehl geschrieben werden.
+* Jede Zeile steht für einen Befehl
+* Der "/", der im Ingame-Chat jeweils für Befehle verwendet wird, wird hier im Textfile weggelassen
+* Alle Befehle werden dann Zeile für Zeile innerhalb eines Ticks abgearbeitet
+* Hier eine Beispiel-Funktion "donner.mcfunction", welche immer um Mitternacht ein Unwetter erzeugt:
+<pre><code>#Speichere die aktuelle Minecraft Zeit (ticks) in ein neues Scoreboard Objekt "#time" mit dem Zielnamen "time" 
+execute store result score #time time run time query daytime
+#Führe den Befehl "weather thunder" (Wetter gleich Gewitter) aus, sobald die Zeit 18000 ticks = Mitternacht ist
+execute if score #time time matches 18000 run weather thunder</code></pre>
