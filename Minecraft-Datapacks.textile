@@ -16,3 +16,4 @@ Datenpaket Grundstruktur erstellen:
 # Innerhalb des "wetter" Ordners muss dann noch ein Ordner "functions" sein, worin dann alle eigenen Funktionen sind.
 # In diesen "funtions" Ordner kommen dann die eigenen Funktionen mit der Endung .mcfunction, z. Bsp. "donner.mcfunction", mit Befehlen darin, die Donner erzeugen
 # Der gesammte Verzeichnispfad würde dann so lauten: ".minecraft/saves/_Weltname_/datapacks/data/wetter/functions/donner.mcfunction"
+# Ein Template kann hier runtergeladen werden -> "Datenpaket Template":https://github.com/hanselmarcel/TechLab/blob/master/Weltname.zip
