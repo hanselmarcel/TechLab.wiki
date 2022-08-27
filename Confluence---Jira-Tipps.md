@@ -9,4 +9,11 @@
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187041350-fb038fc7-3993-4678-9a5a-3a145fc1c375.png)</kbd>
 1. Spalten bei Favoritenfiltern können individuell eingestellt werden.
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187041423-09ab96fc-5dbb-4cac-856e-14f298161563.png)</kbd>
+1. Mit der "Punkt" Taste können Jira Aufgaben schnell und einfach editiert werden. Weitere Tastenkürzel hier:
+<kbd>![image](https://user-images.githubusercontent.com/37879401/187041594-99c8ed19-c0f2-4c45-9e80-1fd184457137.png)</kbd>
+1. Kommentare bei Jira Aufgaben können auch so eingestellt werden, dass diese nur bestimmte Personen sehen können.
+<kbd>![image](https://user-images.githubusercontent.com/37879401/187041725-a646348e-15b5-4d0b-b60f-fd88b02abfd5.png)</kbd>
+
+
+
 
