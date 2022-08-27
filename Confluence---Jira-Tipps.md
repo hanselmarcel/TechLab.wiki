@@ -13,6 +13,9 @@
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187041594-99c8ed19-c0f2-4c45-9e80-1fd184457137.png)</kbd>
 1. Kommentare bei Jira Aufgaben können auch so eingestellt werden, dass diese nur bestimmte Personen sehen können.
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187041725-a646348e-15b5-4d0b-b60f-fd88b02abfd5.png)</kbd>
+1. Du kann Dir ein E-Mail senden lassen für jeden deiner Filter, z. Bsp. jeden Montag alle Aufgaben der Woche per Mail senden lassen
+<kbd>![image](https://user-images.githubusercontent.com/37879401/187042097-8a80bd74-04a4-4474-9262-a715683fc498.png)</kbd>
+
 
 
 
