@@ -1,7 +1,9 @@
 ## Confluence
+1. Füge in der Sidebar/Header/Footer auf dem persönlichen Bereich weitere Links, etc. hinzu.
+<kbd>![image](https://user-images.githubusercontent.com/37879401/187083617-c08819f9-7e62-45ac-b1f4-8ac180b0050f.png)</kbd>
+1. Aus Tabellen in Confluence direkt mehrere Jira Aufgaben erstellen.
+[Video: Jira Aufgaben direkt aus Confluence Tabellen erstellen](https://www.youtube.com/watch?v=fpuMAfBwf_8)
 1. 
-
-
 
 
 ## Jira
