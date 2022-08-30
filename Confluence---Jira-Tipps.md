@@ -1,10 +1,12 @@
 ## Confluence
 1. Füge in der Sidebar/Header/Footer auf dem persönlichen Bereich weitere Links, etc. hinzu.
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187083617-c08819f9-7e62-45ac-b1f4-8ac180b0050f.png)</kbd>
-1. Sidebar im persönlichen Bereich ändern.
+1. Sidebar ändern.
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187084825-5243399b-ff4e-4893-8d67-7dfcb9ebeec7.png)</kbd>
-1. Neues Template im persönlichen Bereich erstellen.
+1. Neues Template erstellen.
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187085402-2f91ca72-2041-4eff-b150-bf93ba3059c6.png)</kbd>
+1. Mit Seiteneigenschaft/Seiteneigenschaftsbericht Makro & Templates Projekte/Dokumente erfassen
+ [Youtube Video](https://www.youtube.com/watch?v=ezi613uDK5I&list=PLkh7gK_ls4scU0a0RBouhMw8eT-G3wdA1&index=11&t=105s)
 1. Aus Tabellen in Confluence direkt mehrere Jira Aufgaben erstellen.
 [Video: Jira Aufgaben direkt aus Confluence Tabellen erstellen](https://www.youtube.com/watch?v=fpuMAfBwf_8)
 1. Word als Seiten in Confluence importieren
