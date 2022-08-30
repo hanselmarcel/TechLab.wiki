@@ -15,7 +15,9 @@
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187503353-ed10bb54-3e80-48dd-822d-10a61ef88bd0.png)</kbd>
 1. Aufgaben sich ansehen
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187504369-e7247cee-e9ca-4c59-8506-11819c677102.png)</kbd>
-1. 
+1. Tastenkürzel Confluence
+<kbd>![image](https://user-images.githubusercontent.com/37879401/187504762-4a5acc39-e247-497c-a575-f39fa97606ff.png)</kbd>
+
  
 
 ## Jira
