@@ -11,7 +11,12 @@
 [Video: Jira Aufgaben direkt aus Confluence Tabellen erstellen](https://www.youtube.com/watch?v=fpuMAfBwf_8)
 1. Word als Seiten in Confluence importieren
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187084647-b23bf9ed-3f82-47cd-8d1d-3f591b2416f3.png)</kbd>
-
+1. Automatisches Beobachten von Seiten beim Bearbeiten/Erstellen abstellen
+<kbd>![image](https://user-images.githubusercontent.com/37879401/187503353-ed10bb54-3e80-48dd-822d-10a61ef88bd0.png)</kbd>
+1. Aufgaben sich ansehen
+<kbd>![image](https://user-images.githubusercontent.com/37879401/187504369-e7247cee-e9ca-4c59-8506-11819c677102.png)</kbd>
+1. 
+ 
 
 ## Jira
 1. Schau dir kürzlich bearbeitete Jira Aufgaben an.
