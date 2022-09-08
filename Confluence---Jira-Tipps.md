@@ -1,3 +1,9 @@
+## Generelle Tipps und Tricks:
+1. [Confluence Cloud Resources](https://support.atlassian.com/confluence-cloud/resources/)
+1.  [Jira Cloud Resources](https://support.atlassian.com/jira-software-cloud/resources/)
+1.  [Jans Einfach Youtube Confluence und Jira Tipps und Tricks](https://www.youtube.com/playlist?list=PLkh7gK_ls4scU0a0RBouhMw8eT-G3wdA1)
+1. [K15t Youtube Confluence und Jira Tipps und Tricks](https://www.youtube.com/c/K15t_yt)
+
 ## Confluence
 1. Füge in der Sidebar/Header/Footer auf dem persönlichen Bereich weitere Links, etc. hinzu.
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187083617-c08819f9-7e62-45ac-b1f4-8ac180b0050f.png)</kbd>
