@@ -1,6 +1,3 @@
-## Miro Board zum Sammmeln unseres Tipps und Tricks:
-[Confluence & Jira Board Tipps und Tricks](https://miro.com/app/board/uXjVPYj56CI=/?share_link_id=262063189041)
-
 ## Generelle Tipps und Tricks:
 1. [Confluence Cloud Resources](https://support.atlassian.com/confluence-cloud/resources/)
 1.  [Jira Cloud Resources](https://support.atlassian.com/jira-software-cloud/resources/)
