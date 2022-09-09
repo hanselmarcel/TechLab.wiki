@@ -19,7 +19,7 @@
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187084647-b23bf9ed-3f82-47cd-8d1d-3f591b2416f3.png)</kbd>
 1. Automatisches Beobachten von Seiten beim Bearbeiten/Erstellen abstellen
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187503353-ed10bb54-3e80-48dd-822d-10a61ef88bd0.png)</kbd>
-1. Aufgaben sich ansehen
+1. Sich die eigenen Aufgaben ansehen
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187504369-e7247cee-e9ca-4c59-8506-11819c677102.png)</kbd>
 1. Tastenkürzel Confluence
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187504762-4a5acc39-e247-497c-a575-f39fa97606ff.png)</kbd>
@@ -35,7 +35,7 @@
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187041594-99c8ed19-c0f2-4c45-9e80-1fd184457137.png)</kbd>
 1. Kommentare bei Jira Aufgaben können auch so eingestellt werden, dass diese nur bestimmte Personen sehen können.
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187041725-a646348e-15b5-4d0b-b60f-fd88b02abfd5.png)</kbd>
-1. Du kann Dir ein E-Mail senden lassen für jeden deiner Filter, z. Bsp. jeden Montag alle Aufgaben der Woche per Mail senden lassen
+1. Du kannst Dir eine E-Mail senden lassen für jeden deiner Filter, z. Bsp. jeden Montag alle Aufgaben der Woche per Mail senden lassen.
 <kbd>![image](https://user-images.githubusercontent.com/37879401/187042097-8a80bd74-04a4-4474-9262-a715683fc498.png)</kbd>
 
 
