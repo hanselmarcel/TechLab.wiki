@@ -15,6 +15,12 @@ Online Python Code ausführen: [Python Online Online Editor](https://www.python-
 Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/TechLab/files/9828047/Python.Cheat.Sheet.pdf)
 
 # Get Started
+* Python installieren: [Neueste Version herunterladen](https://www.python.org/downloads/) (**Häckchen bei "Add python.exe to PATH" setzen** / [Anleitung](https://realpython.com/add-python-to-path/))
+* Python IDLE starten und neues File erstellen, danach File speichern, mit F5 (Run->Run Module) ausführen
+
+# Aufgaben
+1. Schreibe das Programm "Hallo Welt" und führe es aus!
+
 
 
 
