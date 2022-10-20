@@ -1,7 +1,11 @@
 # Tutorials
+Python Dokumentation: [Documentation](https://docs.python.org/3/index.html)
+
 Gutes Buch für Einsteiger: Python for Kids (Gregor Lingl) -> [Swisscovery Link](https://ostgr.swisscovery.slsp.ch/permalink/41SLSP_FHO/1mn56ln/alma991170372566305501)
 
 Tutorial für Anfänger: [Python3 Tutorial](https://www.python-kurs.eu/python3_kurs.php)
+
+Interaktives Tutorial: [Learn Python](https://www.learnpython.org/en/Welcome)
 
 Tutorial für Fortgeschrittene: [Dive into Python 3](https://diveintopython3.net/)
 
@@ -19,7 +23,9 @@ Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/Tec
 * Python IDLE starten und neues File erstellen, danach File speichern, mit F5 (Run->Run Module) ausführen
 
 # Aufgaben
+**Tipps & Lösungen sind auf diesem [Edupad](https://edupad.ch/p/ir4qdAA5as) zu finden!**
 1. Schreibe das Programm "Hallo Welt" und führe es aus!
+
 
 
 
