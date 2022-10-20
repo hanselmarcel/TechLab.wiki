@@ -22,6 +22,9 @@ Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/Tec
 * Python installieren: [Neueste Version herunterladen](https://www.python.org/downloads/) (**Häckchen bei "Add python.exe to PATH" setzen** / [Anleitung](https://realpython.com/add-python-to-path/))
 * Python IDLE starten und neues File erstellen, danach File speichern, mit F5 (Run->Run Module) ausführen
 
+# Theorie, Aufgaben, Lösungen
+[1 > Print](https://github.com/hanselmarcel/TechLab/files/9829864/PROG-0-Gesamt.pptx)
+
 
 
 
