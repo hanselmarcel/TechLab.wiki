@@ -24,7 +24,18 @@ Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/Tec
 
 # Aufgaben
 **Tipps & Lösungen sind auf diesem [Edupad](https://edupad.ch/p/ir4qdAA5as) zu finden!**
-1. Schreibe das Programm "Hallo Welt" und führe es aus!
+1. Schreibe das Programm "Hallo Welt" und führe es aus.
+2. Addiere/Subtrahiere/Multipliziere/Dividiere die Zahlen 1 bis 5 und gib das Resultat jeweils aus.
+3. Gib folgendes Ausgabe aus: 
+
+![image](https://user-images.githubusercontent.com/37879401/196924848-5bc58688-0259-48cd-b996-e947e340c44d.png)
+
+
+
+
+
+
+
 
 
 
