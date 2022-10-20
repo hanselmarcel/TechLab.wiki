@@ -28,7 +28,9 @@ Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/Tec
 2. Addiere/Subtrahiere/Multipliziere/Dividiere die Zahlen 1 bis 5 und gib das Resultat jeweils aus.
 3. Gib folgendes Ausgabe aus: 
 
-![image](https://user-images.githubusercontent.com/37879401/196924848-5bc58688-0259-48cd-b996-e947e340c44d.png)
+![image](https://user-images.githubusercontent.com/37879401/196940568-6efb4614-c001-493b-8a2b-f7eb75d1ad29.png)
+
+
 
 
 
