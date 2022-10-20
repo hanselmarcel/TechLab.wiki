@@ -22,14 +22,6 @@ Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/Tec
 * Python installieren: [Neueste Version herunterladen](https://www.python.org/downloads/) (**Häckchen bei "Add python.exe to PATH" setzen** / [Anleitung](https://realpython.com/add-python-to-path/))
 * Python IDLE starten und neues File erstellen, danach File speichern, mit F5 (Run->Run Module) ausführen
 
-# Aufgaben
-**Tipps & Lösungen sind auf diesem [Edupad](https://edupad.ch/p/ir4qdAA5as) zu finden!**
-1. Schreibe das Programm "Hallo Welt" und führe es aus.
-2. Addiere/Subtrahiere/Multipliziere/Dividiere die Zahlen 1 bis 5 und gib das Resultat jeweils aus.
-3. Gib folgendes Ausgabe aus: 
-
-![image](https://user-images.githubusercontent.com/37879401/196940568-6efb4614-c001-493b-8a2b-f7eb75d1ad29.png)
-
 
 
 
