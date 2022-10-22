@@ -22,8 +22,11 @@ Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/Tec
 * Python installieren: [Neueste Version herunterladen](https://www.python.org/downloads/) (**Häckchen bei "Add python.exe to PATH" setzen** / [Anleitung](https://realpython.com/add-python-to-path/))
 * Python IDLE starten und neues File erstellen, danach File speichern, mit F5 (Run->Run Module) ausführen
 
-# Theorie, Aufgaben, Lösungen
-[1 > Print](https://github.com/hanselmarcel/TechLab/files/9829864/PROG-0-Gesamt.pptx)
+# Theorie
+1. [PROG-print_strings_variablen.pptx](https://github.com/hanselmarcel/TechLab/files/9843860/PROG-print_strings_variablen.pptx)
+1. [PROG-turtle.pptx](https://github.com/hanselmarcel/TechLab/files/9843883/PROG-turtle.pptx)
+
+
 
 
 
