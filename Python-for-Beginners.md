@@ -30,6 +30,9 @@ Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/Tec
 1. [PROG-list_dictionaries.pptx](https://github.com/hanselmarcel/TechLab/files/9877552/PROG-list_dictionaries.pptx)
 1. [PROG-funktionen.pptx](https://github.com/hanselmarcel/TechLab/files/9877759/PROG-funktionen.pptx)
 1. [PROG-input_output.pptx](https://github.com/hanselmarcel/TechLab/files/9877848/PROG-input_output.pptx)
+1. [PROG-textanalyse.pptx](https://github.com/hanselmarcel/TechLab/files/9880368/PROG-textanalyse.pptx) -> [20min.txt](https://github.com/hanselmarcel/TechLab/files/9880310/20min.txt)
+1. [PROG-visualisierungen.pptx](https://github.com/hanselmarcel/TechLab/files/9880435/PROG-visualisierungen.pptx)
+
 
 # Aufgaben
 1. [Aufgaben.pdf](https://github.com/hanselmarcel/TechLab/files/9877995/Aufgaben.pdf)
