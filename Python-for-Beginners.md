@@ -35,9 +35,9 @@ Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/Tec
 
 
 # Aufgaben
-1. [Aufgaben.pdf](https://github.com/hanselmarcel/TechLab/files/9877995/Aufgaben.pdf)
-1. [Python Übungen.pdf](https://github.com/hanselmarcel/TechLab/files/9877930/Python.Ubungen.pdf)
-1. [Python_Übungen.txt](https://github.com/hanselmarcel/TechLab/files/9877950/Python_Ubungen.txt)
+1. [Python Aufgaben.pdf](https://github.com/hanselmarcel/TechLab/files/9877995/Aufgaben.pdf)
+1. [Python Weitere Übungen 1.pdf](https://github.com/hanselmarcel/TechLab/files/9877930/Python.Ubungen.pdf)
+1. [Python Weitere Übungen 2.txt](https://github.com/hanselmarcel/TechLab/files/9877950/Python_Ubungen.txt)
 
 # Hilfe
 [Deutsches Python Forum](https://www.python-forum.de/)
