@@ -28,6 +28,22 @@ Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/Tec
 1. [PROG-if_while.pptx](https://github.com/hanselmarcel/TechLab/files/9846299/PROG-if_while.pptx)
 1. [PROG-for.pptx](https://github.com/hanselmarcel/TechLab/files/9846300/PROG-for.pptx)
 1. [PROG-list_dictionaries.pptx](https://github.com/hanselmarcel/TechLab/files/9877552/PROG-list_dictionaries.pptx)
+1. [PROG-funktionen.pptx](https://github.com/hanselmarcel/TechLab/files/9877759/PROG-funktionen.pptx)
+1. [PROG-input_output.pptx](https://github.com/hanselmarcel/TechLab/files/9877848/PROG-input_output.pptx)
+
+# Aufgaben
+1. [Aufgaben.pdf](https://github.com/hanselmarcel/TechLab/files/9877995/Aufgaben.pdf)
+1. [Python Übungen.pdf](https://github.com/hanselmarcel/TechLab/files/9877930/Python.Ubungen.pdf)
+1. [Python_Übungen.txt](https://github.com/hanselmarcel/TechLab/files/9877950/Python_Ubungen.txt)
+
+# Hilfe
+[Deutsches Python Forum](https://www.python-forum.de/)
+[Deutsches Python Wiki](https://wiki.python.org/moin/GermanLanguage)
+
+
+
+
+
 
 
 
