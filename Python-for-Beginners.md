@@ -38,6 +38,7 @@ Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/Tec
 
 # Hilfe
 [Deutsches Python Forum](https://www.python-forum.de/)
+
 [Deutsches Python Wiki](https://wiki.python.org/moin/GermanLanguage)
 
 
