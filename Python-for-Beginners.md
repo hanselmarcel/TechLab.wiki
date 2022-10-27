@@ -27,6 +27,8 @@ Cheat Cheat Python: [Python Cheat Sheet.pdf](https://github.com/hanselmarcel/Tec
 1. [PROG-turtle.pptx](https://github.com/hanselmarcel/TechLab/files/9843883/PROG-turtle.pptx)
 1. [PROG-if_while.pptx](https://github.com/hanselmarcel/TechLab/files/9846299/PROG-if_while.pptx)
 1. [PROG-for.pptx](https://github.com/hanselmarcel/TechLab/files/9846300/PROG-for.pptx)
+1. [PROG-list_dictionaries.pptx](https://github.com/hanselmarcel/TechLab/files/9877552/PROG-list_dictionaries.pptx)
+
 
 
 
