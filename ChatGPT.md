@@ -4,7 +4,7 @@
 
 ### ChatGPT Explained
 * [https://www.youtube.com/watch?v=QywYTaiemD8](https://www.youtube.com/watch?v=QywYTaiemD8)
-* [ChatGPT on Wikipedia](https://en.wikipedia.org/wiki/ChatGPT#:~:text=ChatGPT%20(Chat%20Generative%20Pre%2Dtrained,supervised%20and%20reinforcement%20learning%20techniques.)
+* [ChatGPT on Wikipedia](https://en.wikipedia.org/wiki/ChatGPT#:~:text=ChatGPT%20Chat%20Generative%20Pre%2Dtrained,supervised%20and%20reinforcement%20learning%20techniques)
 
 ### Examples
 * [https://platform.openai.com/examples](https://platform.openai.com/examples)
