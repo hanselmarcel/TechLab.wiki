@@ -43,3 +43,12 @@ https://games.ozoblockly.com/shapetracer-basic
 # LittleBits
 ## Getting Started
 https://classroom.littlebits.com/kits/educator-quick-start-guide
+
+## Übersicht alles litteBits
+https://classroom.littlebits.com/bit-o-pedia
+
+## Projekte
+https://classroom.littlebits.com/explore/search?type=inventions
+
+## Editor
+https://cdn.shopify.com/s/files/1/0306/6419/6141/files/introduction-to-the-little-bits-fuse-app.pdf?v=1622568261
