@@ -13,4 +13,6 @@ https://calliope.cc/calliope-mini/technische-daten
 ## Programmieren
 https://calliope.cc/programmieren/editoren
 
+## Projekte
+https://calliope.cc/projekte
 
