@@ -39,3 +39,7 @@ https://files.ozobot.com/stem-education/Ozobot-Color-Codes-Chart.pdf
 
 ## Editor
 https://games.ozoblockly.com/shapetracer-basic
+
+# LittleBits
+## Getting Started
+https://classroom.littlebits.com/kits/educator-quick-start-guide
