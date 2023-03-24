@@ -61,4 +61,7 @@ https://www.generationrobots.com/blog/en/alpha-mini-educational-robot-getting-st
 ## Editor
 https://assets-new.ubtrobot.com/downloads/AlphaRobot1s_QT_setupV2.3.1.1011.exe?download
 
+## Editor Manual
+https://assets-new.ubtrobot.com/downloads/Alpha%201S%20Operation%20user%20manual%20for%20PC.pdf?download
+
 
