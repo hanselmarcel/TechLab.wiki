@@ -54,4 +54,11 @@ https://classroom.littlebits.com/explore/search?type=inventions
 https://fuse.littlebits.com/
 
 # Ubtech Alpha
+## Getting Started
+https://www.bibliomedia.ch/de/wp-content/uploads/sites/2/handbuch-ubtech-alpha-v2.0.pdf
+https://www.generationrobots.com/blog/en/alpha-mini-educational-robot-getting-started-guide-by-ubtech-robotics/
+
+## Editor
+
+
 
