@@ -51,4 +51,4 @@ https://classroom.littlebits.com/bit-o-pedia
 https://classroom.littlebits.com/explore/search?type=inventions
 
 ## Editor
-https://cdn.shopify.com/s/files/1/0306/6419/6141/files/introduction-to-the-little-bits-fuse-app.pdf?v=1622568261
+https://fuse.littlebits.com/
