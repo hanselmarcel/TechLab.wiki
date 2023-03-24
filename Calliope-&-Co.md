@@ -59,6 +59,6 @@ https://www.bibliomedia.ch/de/wp-content/uploads/sites/2/handbuch-ubtech-alpha-v
 https://www.generationrobots.com/blog/en/alpha-mini-educational-robot-getting-started-guide-by-ubtech-robotics/
 
 ## Editor
-
+https://assets-new.ubtrobot.com/downloads/AlphaRobot1s_QT_setupV2.3.1.1011.exe?download
 
 
