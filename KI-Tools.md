@@ -40,6 +40,16 @@ Musiktracks generieren und verändern per AI
 ### Dokumentation
 Leider gibt es keine gute Dokumentation dazu, aber hier ein Video:
 [https://www.youtube.com/watch?v=7scy1Hq9m3A&t=1s](https://www.youtube.com/watch?v=7scy1Hq9m3A&t=1s)
-### Great Resources
 
+## Voicemod
+### Link
+[https://www.voicemod.net/](https://www.voicemod.net/)
+### Beschreibung
+Musiktracks generieren und Lyrics hinzufügen
+### Dokumentation
+Nur ein FAQ und eine spärliche Doku
+
+[https://support.voicemod.net/hc/en-us](https://support.voicemod.net/hc/en-us)
+
+[https://www.voicemod.net/how-to-use-voicemod-complete-guide/](https://www.voicemod.net/how-to-use-voicemod-complete-guide/)
 
