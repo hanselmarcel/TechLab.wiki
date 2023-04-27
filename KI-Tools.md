@@ -32,6 +32,22 @@ Dieser Discord Bot erstellt per KI aus Textbeschreibungen Bilder.
 
 [https://www.youtube.com/watch?v=jCr9tr-iX_0&list=PLf-bJpKeji6ReF9Lu1yyqaEhGxp2U08R6](https://www.youtube.com/watch?v=jCr9tr-iX_0&list=PLf-bJpKeji6ReF9Lu1yyqaEhGxp2U08R6)
 
+## NVIDIA Canvas
+### Link
+[https://www.nvidia.com/en-us/studio/canvas/](https://www.nvidia.com/en-us/studio/canvas/)
+### Beschreibung
+Landschaften generieren mittels Brushstrokes
+### Dokumentation
+[https://www.nvidia.com/en-us/studio/canvas/user-guide/](https://www.nvidia.com/en-us/studio/canvas/user-guide/)
+
+## Kaiber
+### Link
+[https://kaiber.ai/](https://kaiber.ai/)
+### Beschreibung
+Per Textbeschreibung Videos generieren
+### Dokumentation
+[https://kaiber.ai/how-it-works](https://kaiber.ai/how-it-works)
+
 ## Sounddraw
 ### Link
 [https://soundraw.io/](https://soundraw.io/)
@@ -39,6 +55,7 @@ Dieser Discord Bot erstellt per KI aus Textbeschreibungen Bilder.
 Musiktracks generieren und verändern per AI
 ### Dokumentation
 Leider gibt es keine gute Dokumentation dazu, aber hier ein Video:
+
 [https://www.youtube.com/watch?v=7scy1Hq9m3A&t=1s](https://www.youtube.com/watch?v=7scy1Hq9m3A&t=1s)
 
 ## Voicemod
@@ -52,4 +69,14 @@ Nur ein FAQ und eine spärliche Doku
 [https://support.voicemod.net/hc/en-us](https://support.voicemod.net/hc/en-us)
 
 [https://www.voicemod.net/how-to-use-voicemod-complete-guide/](https://www.voicemod.net/how-to-use-voicemod-complete-guide/)
+
+## Synthesizer V
+### Link
+[https://dreamtonics.com/synthesizerv/](https://dreamtonics.com/synthesizerv/)
+### Beschreibung
+Musiktracks generieren und verändern per AI
+### Dokumentation
+[https://synthesizerv.com/manual/](https://synthesizerv.com/manual/)
+
+
 
