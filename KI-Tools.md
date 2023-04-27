@@ -1,5 +1,9 @@
 Neben ChatGPT gibt es noch eine Reihe an weiteren spannenden KI Tools.
 
+**Great resource for an overiew of Generative AI**
+
+[https://github.com/filipecalegario/awesome-generative-ai](https://github.com/filipecalegario/awesome-generative-ai)
+
 ## Midjourney
 ### Link
 [https://www.midjourney.com/app/](https://www.midjourney.com/app/)
@@ -28,6 +32,13 @@ Dieser Discord Bot erstellt per KI aus Textbeschreibungen Bilder.
 
 [https://www.youtube.com/watch?v=jCr9tr-iX_0&list=PLf-bJpKeji6ReF9Lu1yyqaEhGxp2U08R6](https://www.youtube.com/watch?v=jCr9tr-iX_0&list=PLf-bJpKeji6ReF9Lu1yyqaEhGxp2U08R6)
 
-
+## Sounddraw
+### Link
+[https://soundraw.io/](https://soundraw.io/)
+### Beschreibung
+Musiktracks generieren per AI
+### Dokumentation
+[https://docs.midjourney.com/docs/quick-start](https://docs.midjourney.com/docs/quick-start)
+### Great Resources
 
 
