@@ -1,0 +1,33 @@
+Neben ChatGPT gibt es noch eine Reihe an weiteren spannenden KI Tools.
+
+## Midjourney
+### Link
+[https://www.midjourney.com/app/](https://www.midjourney.com/app/)
+### Beschreibung
+Dieser Discord Bot erstellt per KI aus Textbeschreibungen Bilder.
+### Dokumentation
+[https://docs.midjourney.com/docs/quick-start](https://docs.midjourney.com/docs/quick-start)
+### Great Resources
+**Collection of resources**
+
+[https://wiki.artmechanicum.com/wiki/MidJourney:_General_Resources](https://wiki.artmechanicum.com/wiki/MidJourney:_General_Resources)
+
+**Styles and Keyword Reference**
+
+[https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference](https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference)
+
+**Prompt Generators**
+
+[https://prompterguide.com/prompter/](https://prompterguide.com/prompter/)
+
+[https://github.com/526christian/AI-Image-PromptGenerator](https://github.com/526christian/AI-Image-PromptGenerator)
+
+**Youtube**
+
+[https://www.youtube.com/watch?v=F92cUHms2vk&list=PLWV26Jk6VfmTv15E7fZnPqNIMpR2lHv0D](https://www.youtube.com/watch?v=F92cUHms2vk&list=PLWV26Jk6VfmTv15E7fZnPqNIMpR2lHv0D)
+
+[https://www.youtube.com/watch?v=jCr9tr-iX_0&list=PLf-bJpKeji6ReF9Lu1yyqaEhGxp2U08R6](https://www.youtube.com/watch?v=jCr9tr-iX_0&list=PLf-bJpKeji6ReF9Lu1yyqaEhGxp2U08R6)
+
+
+
+
