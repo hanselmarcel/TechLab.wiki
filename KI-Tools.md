@@ -36,9 +36,10 @@ Dieser Discord Bot erstellt per KI aus Textbeschreibungen Bilder.
 ### Link
 [https://soundraw.io/](https://soundraw.io/)
 ### Beschreibung
-Musiktracks generieren per AI
+Musiktracks generieren und verändern per AI
 ### Dokumentation
-[https://docs.midjourney.com/docs/quick-start](https://docs.midjourney.com/docs/quick-start)
+Leider gibt es keine gute Dokumentation dazu, aber hier ein Video:
+[https://www.youtube.com/watch?v=7scy1Hq9m3A&t=1s](https://www.youtube.com/watch?v=7scy1Hq9m3A&t=1s)
 ### Great Resources
 
 
