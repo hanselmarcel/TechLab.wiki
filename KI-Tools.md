@@ -1,6 +1,6 @@
-Präsentation von heute
+Präsentation von heute 4. Mai 23:
 
-[KI_Tools.pptx](https://github.com/hanselmarcel/TechLab/files/11398331/KI_Tools.pptx)
+[KI_Tools.pptx](https://github.com/hanselmarcel/TechLab/files/11398626/KI_Tools.pptx)
 
 Neben ChatGPT gibt es noch eine Reihe an weiteren spannenden KI Tools.
 
