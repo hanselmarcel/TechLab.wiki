@@ -1,3 +1,7 @@
+Präsentation von heute
+
+[KI_Tools.pptx](https://github.com/hanselmarcel/TechLab/files/11398331/KI_Tools.pptx)
+
 Neben ChatGPT gibt es noch eine Reihe an weiteren spannenden KI Tools.
 
 **Great resource for an overiew of Generative AI**
