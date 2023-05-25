@@ -33,5 +33,32 @@ execute if score #time time matches 18000 run weather thunder</code></pre>
 * Die Funktion kann nun innerhalb des Spieles mittels der Konsole und der Eingabe von /function wetter:donner gestartet werden. Wenn man anschliessend was in der Funktion ändert, muss man nicht jedes Mal Minecraft neu starten, sondern nur mittels dem Befehl /reload das Datenpaket neu laden.
 
 **Load und Tick Funktionen:**
-* Es gibt in einem Datenpaket auch die Möglichkeit, eine Funktion direkt bei Spielstart oder bei jedem Tick ausführen zu lassen.
-* Funktion bei Spielstart laufen lassen: # ".minecraft/saves/_Weltname_/datapacks/data/minecraft/tags/functions/load.json" öffnen
+* Es gibt in einem Datenpaket auch die Möglichkeit, eine Funktion direkt bei Spielstart oder bei jedem Tick (20mal pro Sekunde) ausführen zu lassen.
+* Bei Spielstart könnte man zum Beispiel eine Funktion laufen lassen, die dem Spieler eine Willkommensnachricht sendet.
+* Bei jedem Tick könnte man eine Funktion laufen lassen, die im Hintergrund die Zeit des Spieles erfasst.
+
+* Funktion bei Spielstart laufen lassen: 
+
+# ".minecraft/saves/_Weltname_/datapacks/data/minecraft/tags/functions/load.json" öffnen.
+# innerhalb des JSON Files folgenes schreiben:
+<pre><code>{
+    "replace": false,
+    "values": [
+        "<namespace>:function_name1, <namespace>:function_name2, ..."
+    ]
+}</code></pre>
+# Die Funktion(en), die man hier ins load.json File reinschreibt, werden bei Spielstart direkt geladen.
+
+
+* Funktion jeden Tick laufen lassen: 
+
+# ".minecraft/saves/_Weltname_/datapacks/data/minecraft/tags/functions/tick.json" öffnen.
+# innerhalb des JSON Files folgenes schreiben:
+<pre><code># ".minecraft/saves/_Weltname_/datapacks/data/minecraft/tags/functions/load.json" öffnen.
+# innerhalb des JSON Files folgenes schreiben:
+<pre><code>{
+    "values": [
+        "<namespace>:function_name1, <namespace>:function_name2, ..."
+    ]
+}</code></pre>
+# Die Funktion(en), die man hier ins tick.json File reinschreibt, werden nun bei jedem Tick ausgeführt.
