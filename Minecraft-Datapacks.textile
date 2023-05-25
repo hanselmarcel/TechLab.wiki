@@ -1,6 +1,13 @@
 **Links:**
 * "Minecraft Wiki Deutsch":https://minecraft.fandom.com/de/wiki/Datenpaket
 * "Minecraft Wiki Englisch":https://minecraft.fandom.com/wiki/Data_pack
+* Data Pack Editor mit Syntax Hilfe: "Visual Studio":https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjfhbT9yZD_AhWhIMUKHV-YDR4QFnoECAYQAQ&url=https%3A%2F%2Fvisualstudio.microsoft.com%2Fde%2F&usg=AOvVaw3dv_hp-JuADfTz6MlRwxUu & "Syntax Addon":https://marketplace.visualstudio.com/items?itemName=arcensoth.language-mcfunction
+*Youtuber, die super Videos zu Datenpaketen und ihren Einsatzmöglichkeiten anbieten:
+
+* "Timber Forge":https://www.youtube.com/watch?v=hDytwq8Jl-I&list=PLi7Dhu-qOl8MK-ztDlSNRYr78QseQWNmX
+* "Halbzwilling (Deutsch!)":https://www.youtube.com/@halbzwilling/search?query=Datapack
+* "Legitimoose":https://www.youtube.com/watch?v=vpZqPBEo-l0&list=PLpjtAMQmETlSOZzZbQOmoU87js78dZGbO
+* "PwrDown":https://www.youtube.com/watch?v=MKGTxYuEb94&list=PLD1-IogYHH9RctustSoh7Jz6yfAh5nkb8
 
 **Datenpaket Grundstruktur erstellen:**
 # Im Ordner ".minecraft/saves/_Weltname_/datapacks" neuer Datenpaket Ordner benennen
@@ -42,10 +49,7 @@ execute if score #time time matches 18000 run weather thunder</code></pre>
 # ".minecraft/saves/_Weltname_/datapacks/data/minecraft/tags/functions/load.json" öffnen.
 # innerhalb des JSON Files folgenes schreiben:
 <pre><code>{
-    "replace": false,
-    "values": [
-        "<namespace>:function_name1, <namespace>:function_name2, ..."
-    ]
+    "values": ["<namespace>:function_name1, <namespace>:function_name2, ..."]
 }</code></pre>
 # Die Funktion(en), die man hier ins load.json File reinschreibt, werden bei Spielstart direkt geladen.
 
@@ -57,8 +61,6 @@ execute if score #time time matches 18000 run weather thunder</code></pre>
 <pre><code># ".minecraft/saves/_Weltname_/datapacks/data/minecraft/tags/functions/load.json" öffnen.
 # innerhalb des JSON Files folgenes schreiben:
 <pre><code>{
-    "values": [
-        "<namespace>:function_name1, <namespace>:function_name2, ..."
-    ]
+    "values": ["<namespace>:function_name1, <namespace>:function_name2, ..."]
 }</code></pre>
 # Die Funktion(en), die man hier ins tick.json File reinschreibt, werden nun bei jedem Tick ausgeführt.
