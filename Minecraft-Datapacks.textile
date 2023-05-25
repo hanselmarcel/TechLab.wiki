@@ -31,3 +31,7 @@ execute store result score #time time run time query daytime
 #Führe den Befehl "weather thunder" (Wetter gleich Gewitter) aus, sobald die Zeit 18000 ticks = Mitternacht ist
 execute if score #time time matches 18000 run weather thunder</code></pre>
 * Die Funktion kann nun innerhalb des Spieles mittels der Konsole und der Eingabe von /function wetter:donner gestartet werden. Wenn man anschliessend was in der Funktion ändert, muss man nicht jedes Mal Minecraft neu starten, sondern nur mittels dem Befehl /reload das Datenpaket neu laden.
+
+**Load und Tick Funktionen:**
+* Es gibt in einem Datenpaket auch die Möglichkeit, eine Funktion direkt bei Spielstart oder bei jedem Tick ausführen zu lassen.
+* Funktion bei Spielstart laufen lassen: # ".minecraft/saves/_Weltname_/datapacks/data/minecraft/tags/functions/load.json" öffnen
