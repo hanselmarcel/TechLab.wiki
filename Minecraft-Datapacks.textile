@@ -67,3 +67,20 @@ execute if score #time time matches 18000 run weather thunder</code></pre>
     "values": ["<namespace>:function_name1, <namespace>:function_name2, ..."]
 }</code></pre>
 # Die Funktion(en), die man hier ins tick.json File reinschreibt, werden nun bei jedem Tick ausgeführt.
+
+**Scoreboard nutzen**
+* Ziel ist es ein Scoreboard zu erstellen, welches einem die Uhrzeit in Stunden anzeigt
+
+scoreboard players set a Constants 6000
+scoreboard players set b Constants 24000
+scoreboard players set c Constants 1000
+scoreboard players set d Constants 80
+scoreboard players set e Constants 20
+scoreboard players set f Constants 1
+scoreboard players set h Constants 20
+execute store result score hours Metrics run time query daytime
+scoreboard players operation hours Metrics += a Constants
+scoreboard players operation hours Metrics %= b Constants
+scoreboard players operation hours Metrics /= c Constants
+
+
