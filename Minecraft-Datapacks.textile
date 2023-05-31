@@ -106,10 +106,16 @@ summon cow
 * Beispiel:
 <pre><code>execute if block ~ ~ ~ sand run say "Du stehst auf einem Sand-Block!"
 </code></pre>
-* Der "execute if block ~ ~ ~ sand" Teil überprüft, ob der Block beim Spielerstandort aus Sand besteht.
+* Der "execute if block ~ ~ ~ sand" Teil überprüft, ob der Block beim Spielerstandort (~ ~ ~ = aktueller Ort) aus Sand besteht.
 * Der "run ..." Teil führt dann einen weiteren Befehl aus, falls die Bedingung wahr ist.
 * Man kann die Bedingung auch umkehren, in dem man "unless" anstatt "if" schreibt.
-<pre><code>execute unless block ~ ~ ~ sand run say "Du stehst auf einem nicht auf einem Sand-Block!"
+<pre><code>execute unless block ~ ~ ~ sand run say "Du stehst nicht auf einem Sand-Block!"
+</code></pre>
+* Man kann den Standort (~ ~ ~) auch ändern, indem man "Koordinaten":https://minecraft.fandom.com/de/wiki/Koordinaten reinschreibt.
+<pre><code>execute if block 30 45 100 sand run say "Du stehst auf einem Sand-Block, der genau bei den Koordinaten 30 45 100 ist!"
+</code></pre>
+* Wenn man nun zum vorherigen Beispiel mit den Tieren nur Tiere 4 Blöcke vor dem Spieler erscheinen lassen will, wenn man selbst auf einem Sand-Block steht...
+<pre><code>execute if block ~ ~ ~ sand run function marcel:animals/spawn"
 </code></pre>
 
 **Scoreboard nutzen**
