@@ -104,13 +104,13 @@ summon cow
 **Bedingungen testen**
 * "execute":https://minecraft.fandom.com/de/wiki/Befehl/execute Befehl
 * Beispiel:
-<pre><code>
-execute if block ~ ~ ~ sand run say "Du stehst auf einem Sand-Block!"
+<pre><code>execute if block ~ ~ ~ sand run say "Du stehst auf einem Sand-Block!"
 </code></pre>
 * Der "execute if block ~ ~ ~ sand" Teil überprüft, ob der Block beim Spielerstandort aus Sand besteht.
 * Der "run ..." Teil führt dann einen weiteren Befehl aus, falls die Bedingung wahr ist.
-
-
+* Man kann die Bedingung auch umkehren, in dem man "unless" anstatt "if" schreibt.
+<pre><code>execute unless block ~ ~ ~ sand run say "Du stehst auf einem nicht auf einem Sand-Block!"
+</code></pre>
 
 **Scoreboard nutzen**
 * Ziel ist es ein Scoreboard zu erstellen, welches einem die Uhrzeit in Stunden anzeigt
