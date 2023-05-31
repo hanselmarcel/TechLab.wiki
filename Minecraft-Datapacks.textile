@@ -17,15 +17,16 @@
 # Innerhalb dieses Ordners eine neue Datei erstellen mit Namen "pack.meta" und folgendem Inhalt (wobei pack_format Nummer je nach Minecraft Version anders ist):
 <pre><code>{
   "pack": {
-    "pack_format": 8,
-    "description": "Mein Datenpaket"
+    "pack_format": 10,
+    "description": "Lasse ein Haufen Tiere um den Spieler herum erscheinen"
   }
 }</code></pre>
 # Innerhalb des Datenpaket Ordners einen neuen Ordner namens "data" erstellen
-# Dann kann man innerhalb dieses "data" Ordners seine eigenen Namensräume (= weitere Ordner) erstellen, z. Bsp. "wetter" mit allen Funktionen, die was mit dem Verändern des Wetters zu tun haben
-# Innerhalb des "wetter" Ordners muss dann noch ein Ordner "functions" sein, worin dann alle eigenen Funktionen sind.
-# In diesen "funtions" Ordner kommen dann die eigenen Funktionen mit der Endung .mcfunction, z. Bsp. "donner.mcfunction", mit Befehlen darin, die Donner erzeugen
-# Der gesammte Verzeichnispfad würde dann so lauten: ".minecraft/saves/_Weltname_/datapacks/data/wetter/functions/donner.mcfunction"
+# Dann kann man innerhalb dieses "data" Ordners seine eigenen Namensräume (= weitere Ordner) erstellen, z. Bsp. "marcel" mit allen Funktionen, die was mit meinem spezifischen Datenpaket zu tun haben
+# Innerhalb des "marcel" Ordners muss dann noch ein Ordner "functions" sein, worin dann alle eigenen Funktionen sind.
+# In diesen "funtions" Ordner kommen dann die eigenen Funktionen mit der Endung .mcfunction, z. Bsp. "spawn.mcfunction", mit Befehlen darin, die diverse Tiere erzeugen
+# Zusätzlich kann man diese Funktionen wiederum noch in einen Unterordner reintun, um eine bessere Übersicht aller Funktionen zu gewährleisten -> siehe unten Ordner "animals"
+# Der gesammte Verzeichnispfad würde dann so lauten: ".minecraft/saves/_Weltname_/datapacks/data/marcel/functions/animals/spawn.mcfunction"
 # Ein Template kann hier runtergeladen werden -> "Datenpaket Template":https://github.com/hanselmarcel/TechLab/blob/master/Weltname.zip
 
 **Funktionen:**
@@ -35,12 +36,15 @@
 * Jede Zeile steht für einen Befehl
 * Der "/", der im Ingame-Chat jeweils für Befehle verwendet wird, wird hier im Textfile weggelassen
 * Alle Befehle werden dann Zeile für Zeile innerhalb eines Ticks abgearbeitet
-* Hier eine Beispiel-Funktion "donner.mcfunction", welche immer um Mitternacht ein Unwetter erzeugt:
-<pre><code>#Speichere die aktuelle Minecraft Zeit (ticks) in ein neues Scoreboard Objekt "#time" mit dem Zielnamen "time" 
-execute store result score #time time run time query daytime
-#Führe den Befehl "weather thunder" (Wetter gleich Gewitter) aus, sobald die Zeit 18000 ticks = Mitternacht ist
-execute if score #time time matches 18000 run weather thunder</code></pre>
-* Die Funktion kann nun innerhalb des Spieles mittels der Konsole und der Eingabe von /function wetter:donner gestartet werden. Wenn man anschliessend was in der Funktion ändert, muss man nicht jedes Mal Minecraft neu starten, sondern nur mittels dem Befehl /reload das Datenpaket neu laden.
+* Hier eine Beispiel-Funktion "spawn.mcfunction", welche diverse Tiere um den Spieler herum erscheinen lässt:
+<pre><code>#Lasse beim Spieler Kühe, Schafe, Schweine, Ziegen und Lamas erscheinen
+summon cow
+summon sheep
+summon pig
+summon goat
+summon llama
+</code></pre>
+* Die Funktion kann nun innerhalb des Spieles mittels der Konsole und der Eingabe von /function marcel:animals/spawn gestartet werden. Wenn man anschliessend was in der Funktion ändert, muss man nicht jedes Mal Minecraft neu starten, sondern nur mittels dem Befehl /reload das Datenpaket neu laden.
 
 **Load und Tick Funktionen:**
 * Es gibt in einem Datenpaket auch die Möglichkeit, eine Funktion direkt bei Spielstart oder bei jedem Tick (20mal pro Sekunde) ausführen zu lassen.
@@ -67,6 +71,15 @@ execute if score #time time matches 18000 run weather thunder</code></pre>
     "values": ["<namespace>:function_name1, <namespace>:function_name2, ..."]
 }</code></pre>
 # Die Funktion(en), die man hier ins tick.json File reinschreibt, werden nun bei jedem Tick ausgeführt.
+
+**Bedingungen testen**
+* "Execute":https://minecraft.fandom.com/de/wiki/Befehl/execute Befehl
+* Beispiel:
+<pre><code>
+execute if block ~ ~ ~ dirt run say "Du stehst auf einem Erde-Block!"
+</code></pre>
+
+
 
 **Scoreboard nutzen**
 * Ziel ist es ein Scoreboard zu erstellen, welches einem die Uhrzeit in Stunden anzeigt
