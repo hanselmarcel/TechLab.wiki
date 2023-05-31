@@ -3,6 +3,7 @@
 * "Minecraft Wiki Englisch":https://minecraft.fandom.com/wiki/Data_pack
 * "Visual Studio":https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjfhbT9yZD_AhWhIMUKHV-YDR4QFnoECAYQAQ&url=https%3A%2F%2Fvisualstudio.microsoft.com%2Fde%2F&usg=AOvVaw3dv_hp-JuADfTz6MlRwxUu & "Syntax Addon":https://marketplace.visualstudio.com/items?itemName=arcensoth.language-mcfunction (Data Pack Editor mit Syntax Hilfe)
 * "Befehlsgenerator":https://mcstacker.net/
+* "Prädikate Generator":https://misode.github.io/predicate/
 
 *Youtuber, die super Videos zu Datenpaketen und ihren Einsatzmöglichkeiten anbieten:*
 
@@ -183,5 +184,30 @@ execute as @e[type=pig,limit=1,sort=nearest] at @s run function marcel/animals/s
 * Wenn ich nun folgenden Befehl ausführe, werden automatisch alle Blöcke angesprochen, welche ich in der "blocks.json" Datei reingeschrieben habe:
 <pre><code>/execute at @p if block ~ ~ ~ #marcel:blocks run say Der Spieler steht auf einem wertvollen Block.</code></pre>
 
-
-
+**Prädikate**
+* Mittels Prädikaten kann man sozusagen weitere Bedingungen zum Spiel hinzufügen.
+* Die Struktur sieht so aus:
+<pre><code>data/
+    marcel/
+      predicates/
+          animal_sneaking.json
+</code></pre>
+* Und in der Json Datei könnte man nun folgendes reinschreiben:
+<pre><code>{
+  "condition": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "type": "minecraft:pig",
+    "stepping_on": {
+      "block": {
+        "blocks": [
+          "minecraft:sand"
+        ]
+      }
+    }
+  }
+}</code></pre>
+* Diese Json Datei überprüft nun, ob irgendein Schwein in der Spielwelt auf einem Sand-Block steht.
+* Tipp: Um eine Json Prädikat Datei einfacher zu erstellen, kann man "Prädikat Generatoren":https://misode.github.io/predicate/ benutzen. 
+* Wenn man nun im Spiel folgenden Befehl eingibt, wird der Befehl nu dann ausgeführt, wenn das Prädikat erfüllt wird:
+<pre><code>/execute if predicate marcel:animal_sneaking run Irgendein Schwein steht nun auf einem Sandblock.</code></pre>
