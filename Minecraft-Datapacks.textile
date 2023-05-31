@@ -56,7 +56,7 @@ summon llama
       tags/
         functions/
           load.json
-    fennifith/
+    marcel/
       functions/
         animals/
           load.mcfunction
@@ -83,7 +83,7 @@ Die Struktur der Ordner bei der Tick Funktion sieht genau gleich aus wie bei Loa
       tags/
         functions/
           tick.json
-    fennifith/
+    marcel/
       functions/
         animals/
           tick.mcfunction
@@ -143,16 +143,45 @@ execute as @e[type=pig] run kill @s</code></pre>
 <pre><code># Führt die Funktion "spawn" am Standort beim nächstgelegenen Schwein aus
 execute as @e[type=pig,limit=1,sort=nearest] at @s run function marcel/animals/spawn</code></pre>
 
-scoreboard players set a Constants 6000
-scoreboard players set b Constants 24000
-scoreboard players set c Constants 1000
-scoreboard players set d Constants 80
-scoreboard players set e Constants 20
-scoreboard players set f Constants 1
-scoreboard players set h Constants 20
-execute store result score hours Metrics run time query daytime
-scoreboard players operation hours Metrics += a Constants
-scoreboard players operation hours Metrics %= b Constants
-scoreboard players operation hours Metrics /= c Constants
+**Tags**
+* Mittels Tags kann man einzelne Blöcke, Entities, Funktionen, etc. gruppieren.
+* Die Struktur sieht so aus:
+<pre><code>data/
+    marcel/
+      tags/
+        functions/
+          animals.json
+      functions/
+        animals/
+          function1.function
+          function2.function
+</code></pre>
+* Wir können nun diese 2 Funktionen (function1, function2) in der animals.json Datei aufführen. Hier die animals.json Datei:
+<pre><code>{
+ "values": [
+ "marcel:/animals/function1",
+ "marcel:/animals/function2"
+ ]
+}</code></pre>
+* Um nun beide Funktionen gleichzeitig auszuführen, müssen wir nur folgende Funktion ausführen:
+<pre><code>/function #marcel:animals"</code></pre>
+* Man kann aber ebenso Blöcke gruppieren.
+<pre><code>data/
+    marcel/
+      tags/
+        blocks/
+          blocks.json
+</code></pre>
+* Und hier die blocks.json Datei:
+<pre><code>{
+ "values":[
+ "minecraft:diamond_block",
+ "minecraft:gold_block",
+ "minecraft:emerald_block",
+ ]
+}</code></pre>
+* Wenn ich nun folgenden Befehl ausführe, werden automatisch alle Blöcke angesprochen, welche ich in der "blocks.json" Datei reingeschrieben habe:
+<pre><code>/execute at @p if block ~ ~ ~ #marcel:blocks run say Der Spieler steht auf einem wertvollen Block.</code></pre>
+
 
 
