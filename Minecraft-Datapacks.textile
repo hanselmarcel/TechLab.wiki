@@ -126,11 +126,18 @@ summon cow
 @e = wählt jeden Spieler, jedes Tier und jede Entität in der Welt
 @s = wählt nur die Entität, die den Befehl ausgeführt hat</code></pre>
 * Hierzu kann man nun noch den Typ des Ziels bestimmen, z. Bsp.:
-<pre><code>@e[type=pig]
+<pre><code># Wählt alle Schweine
+@e[type=pig]
+# Wählt genau ein Schwein
 @e[type=pig,limit=1]
+# Wählt das beim Befehlsort am nächsten gelegenen Schwein
 @e[type=pig,limit=1,sort=nearest]
+# Wählt alle Spieler, die im Überlebensmodus sind
 @p[gamemode=survival]
 </code></pre>
+* Wenn man nun den Befehl bei einer Entität ausführen will, der nicht der Spieler sein soll, schreibt man das so:
+<pre><code># Führt den Befehl bei allen Schweinen genau einmal aus und tötet diese
+execute as @e[type=pig] run kill @s</code></pre>
 
 
 scoreboard players set a Constants 6000
