@@ -1,10 +1,10 @@
 **Links:**
 * "Minecraft Wiki Deutsch":https://minecraft.fandom.com/de/wiki/Datenpaket
 * "Minecraft Wiki Englisch":https://minecraft.fandom.com/wiki/Data_pack
-* Data Pack Editor mit Syntax Hilfe: "Visual Studio":https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjfhbT9yZD_AhWhIMUKHV-YDR4QFnoECAYQAQ&url=https%3A%2F%2Fvisualstudio.microsoft.com%2Fde%2F&usg=AOvVaw3dv_hp-JuADfTz6MlRwxUu & "Syntax Addon":https://marketplace.visualstudio.com/items?itemName=arcensoth.language-mcfunction
+* "Visual Studio":https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjfhbT9yZD_AhWhIMUKHV-YDR4QFnoECAYQAQ&url=https%3A%2F%2Fvisualstudio.microsoft.com%2Fde%2F&usg=AOvVaw3dv_hp-JuADfTz6MlRwxUu & "Syntax Addon":https://marketplace.visualstudio.com/items?itemName=arcensoth.language-mcfunction (Data Pack Editor mit Syntax Hilfe)
 * "Befehlsgenerator":https://mcstacker.net/
 
-* Youtuber, die super Videos zu Datenpaketen und ihren Einsatzmöglichkeiten anbieten:
+*Youtuber, die super Videos zu Datenpaketen und ihren Einsatzmöglichkeiten anbieten:*
 
 * "Timber Forge":https://www.youtube.com/watch?v=hDytwq8Jl-I&list=PLi7Dhu-qOl8MK-ztDlSNRYr78QseQWNmX
 * "Halbzwilling (Deutsch!)":https://www.youtube.com/@halbzwilling/search?query=Datapack
