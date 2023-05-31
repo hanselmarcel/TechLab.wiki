@@ -49,35 +49,66 @@ summon llama
 **Load und Tick Funktionen:**
 * Es gibt in einem Datenpaket auch die Möglichkeit, eine Funktion direkt bei Spielstart oder bei jedem Tick (20mal pro Sekunde) ausführen zu lassen.
 * Bei Spielstart könnte man zum Beispiel eine Funktion laufen lassen, die dem Spieler eine Willkommensnachricht sendet.
-* Bei jedem Tick könnte man eine Funktion laufen lassen, die im Hintergrund die Zeit des Spieles erfasst.
-
+* Bei jedem Tick könnte man eine Funktion laufen lassen, die obige spawn Funktion ausführt, sobald der Spieler auf einem bestimmten Block steht.
+* Die Struktur der Ordner sieht dann so aus:
+<pre><code>data/
+    minecraft/
+      tags/
+        functions/
+          load.json
+    fennifith/
+      functions/
+        animals/
+          load.mcfunction
+          spawn.mcfunction
+</code></pre>
 * Funktion bei Spielstart laufen lassen: 
 
 # ".minecraft/saves/_Weltname_/datapacks/data/minecraft/tags/functions/load.json" öffnen.
 # innerhalb des JSON Files folgenes schreiben:
 <pre><code>{
-    "values": ["<namespace>:function_name1, <namespace>:function_name2, ..."]
+    "values": ["marcel:animals/load"]
 }</code></pre>
 # Die Funktion(en), die man hier ins load.json File reinschreibt, werden bei Spielstart direkt geladen.
-
+# Dann in einer neuen Funktion load.mcfunction die Befehle eingeben, die man bei Spielstart ausführen will
+<pre><code>
+say Hallo, lieber Spielender!
+</code></pre>
 
 * Funktion jeden Tick laufen lassen: 
 
+Die Struktur der Ordner bei der Tick Funktion sieht genau gleich aus wie bei Load:
+<pre><code>data/
+    minecraft/
+      tags/
+        functions/
+          tick.json
+    fennifith/
+      functions/
+        animals/
+          tick.mcfunction
+          spawn.mcfunction
+</code></pre>
 # ".minecraft/saves/_Weltname_/datapacks/data/minecraft/tags/functions/tick.json" öffnen.
-# innerhalb des JSON Files folgenes schreiben:
-<pre><code># ".minecraft/saves/_Weltname_/datapacks/data/minecraft/tags/functions/load.json" öffnen.
-# innerhalb des JSON Files folgenes schreiben:
+# innerhalb des JSON Files folgendes schreiben:
 <pre><code>{
-    "values": ["<namespace>:function_name1, <namespace>:function_name2, ..."]
+    "values": ["marcel:animals/tick"]
 }</code></pre>
 # Die Funktion(en), die man hier ins tick.json File reinschreibt, werden nun bei jedem Tick ausgeführt.
+# Dann in einer neuen Funktion tick.mcfunction die Befehle eingeben, die man bei jedem Tick ausführen will
+<pre><code>#Achtung. Untenstehender Befehl nicht ausführen, da der Befehl nun 20mal pro Sekunde eine Kuh erscheinen lassen würde und das Spiel so überfordern würde
+summon cow
+</code></pre>
+# Frage, wie können wir nun den Befehl in der Tick Funktion ändern, so dass eine Kuh nur dann erscheint, wenn der Spieler auf einem Sand Block steht?
 
 **Bedingungen testen**
-* "Execute":https://minecraft.fandom.com/de/wiki/Befehl/execute Befehl
+* "execute":https://minecraft.fandom.com/de/wiki/Befehl/execute Befehl
 * Beispiel:
 <pre><code>
-execute if block ~ ~ ~ dirt run say "Du stehst auf einem Erde-Block!"
+execute if block ~ ~ ~ sand run say "Du stehst auf einem Sand-Block!"
 </code></pre>
+* Der "execute if block ~ ~ ~ sand" Teil überprüft, ob der Block beim Spielerstandort aus Sand besteht.
+* Der "run ..." Teil führt dann einen weiteren Befehl aus, falls die Bedingung wahr ist.
 
 
 
