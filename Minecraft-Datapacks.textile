@@ -115,11 +115,23 @@ summon cow
 <pre><code>execute if block 30 45 100 sand run say "Du stehst auf einem Sand-Block, der genau bei den Koordinaten 30 45 100 ist!"
 </code></pre>
 * Wenn man nun zum vorherigen Beispiel mit den Tieren nur Tiere 4 Blöcke vor dem Spieler erscheinen lassen will, wenn man selbst auf einem Sand-Block steht...
-<pre><code>execute if block ~ ~ ~ sand run function marcel:animals/spawn"
+<pre><code>execute if block ~ ~ ~ sand run function marcel:animals/spawn ^ ^ ^4"
 </code></pre>
 
-**Scoreboard nutzen**
-* Ziel ist es ein Scoreboard zu erstellen, welches einem die Uhrzeit in Stunden anzeigt
+**Zielauswahl**
+* Man kann anstatt den Spieler auch andere Ziele für die Befehle bestimmen
+* Hier eine Übersicht:
+<pre><code>@p = wählt nur den Spieler, der der Ausführung des Befehls am nächsten ist
+@a = wählt jeden Spieler in der Welt (nützlich für Multiplayer-Server/Realms)
+@e = wählt jeden Spieler, jedes Tier und jede Entität in der Welt
+@s = wählt nur die Entität, die den Befehl ausgeführt hat</code></pre>
+* Hierzu kann man nun noch den Typ des Ziels bestimmen, z. Bsp.:
+<pre><code>@e[type=pig]
+@e[type=pig,limit=1]
+@e[type=pig,limit=1,sort=nearest]
+@p[gamemode=survival]
+</code></pre>
+
 
 scoreboard players set a Constants 6000
 scoreboard players set b Constants 24000
