@@ -18,7 +18,7 @@
 # Innerhalb dieses Ordners eine neue Datei erstellen mit Namen "pack.meta" und folgendem Inhalt (wobei pack_format Nummer je nach Minecraft Version anders ist):
 <pre><code>{
   "pack": {
-    "pack_format": 10,
+    "pack_format": 12,
     "description": "Lasse ein Haufen Tiere um den Spieler herum erscheinen"
   }
 }</code></pre>
