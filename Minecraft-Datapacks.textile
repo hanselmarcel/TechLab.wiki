@@ -25,9 +25,8 @@
 # Innerhalb des Datenpaket Ordners einen neuen Ordner namens "data" erstellen
 # Dann kann man innerhalb dieses "data" Ordners seine eigenen Namensräume (= weitere Ordner) erstellen, z. Bsp. "marcel" mit allen Funktionen, die was mit meinem spezifischen Datenpaket zu tun haben
 # Innerhalb des "marcel" Ordners muss dann noch ein Ordner "functions" sein, worin dann alle eigenen Funktionen sind.
-# In diesen "funtions" Ordner kommen dann die eigenen Funktionen mit der Endung .mcfunction, z. Bsp. "spawn.mcfunction", mit Befehlen darin, die diverse Tiere erzeugen
-# Es ist sinnvoll, innerhalb des "functions" Ordners nochmals eine weitere Ordnerhierarchie zu erstellen, wenn man verschieden Funktionen für verschiedene Dinge (Entitäten, Wetter, Zeit, etc.) erstellen will. Notwendig ist dies aber nicht.
-# Zusätzlich kann man diese Funktionen wiederum noch in einen Unterordner reintun, um eine bessere Übersicht aller Funktionen zu gewährleisten -> siehe unten Ordner "animals"
+# Es ist sinnvoll, innerhalb des "functions" Ordners nochmals eine weitere Ordnerhierarchie zu erstellen, wenn man verschieden Funktionen für verschiedene Dinge (Entitäten, Wetter, Zeit, etc.) erstellen will (im untenstehenden Beispiel wäre dies der Ordner "animals"). Notwendig ist dies aber nicht.
+# In den Ordner kommen dann die eigenen Funktionen mit der Endung .mcfunction, z. Bsp. "spawn.mcfunction", mit Befehlen darin, die diverse Tiere erzeugen
 # Der gesammte Verzeichnispfad würde dann so lauten: ".minecraft/saves/_Weltname_/datapacks/data/marcel/functions/animals/spawn.mcfunction"
 # Ein Template kann hier runtergeladen werden -> "Datenpaket Template":https://github.com/hanselmarcel/TechLab/blob/master/Weltname.zip
 
