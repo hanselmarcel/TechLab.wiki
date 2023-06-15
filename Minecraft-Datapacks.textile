@@ -48,8 +48,8 @@ summon llama
 * Die Funktion kann nun innerhalb des Spieles mittels der Konsole und der Eingabe von /function marcel:animals/spawn gestartet werden. Wenn man anschliessend was in der Funktion ändert, muss man nicht jedes Mal Minecraft neu starten, sondern nur mittels dem Befehl /reload das Datenpaket neu laden.
 
 **Load und Tick Funktionen:**
-* Es gibt in einem Datenpaket auch die Möglichkeit, eine Funktion direkt bei Spielstart oder bei jedem Tick (20mal pro Sekunde) ausführen zu lassen.
-* Bei Spielstart könnte man zum Beispiel eine Funktion laufen lassen, die dem Spieler eine Willkommensnachricht sendet.
+* Es gibt in einem Datenpaket auch die Möglichkeit, eine Funktion direkt beim erstmaligen Laden des Datapacks oder bei jedem Tick (20mal pro Sekunde) ausführen zu lassen.
+* Beim Datapack Start könnte man zum Beispiel eine Funktion laufen lassen, die dem Spieler eine Willkommensnachricht sendet.
 * Bei jedem Tick könnte man eine Funktion laufen lassen, die obige spawn Funktion ausführt, sobald der Spieler auf einem bestimmten Block steht.
 * Die Struktur der Ordner sieht dann so aus:
 <pre><code>data/
@@ -70,7 +70,7 @@ summon llama
 <pre><code>{
     "values": ["marcel:animals/load"]
 }</code></pre>
-# Die Funktion(en), die man hier ins load.json File reinschreibt, werden bei Spielstart direkt geladen.
+# Die Funktion(en), die man hier ins load.json File reinschreibt, werden bei 1. Starten des Datapacks direkt geladen.
 # Dann in einer neuen Funktion load.mcfunction die Befehle eingeben, die man bei Spielstart ausführen will
 <pre><code>
 say Hallo, lieber Spielender!
