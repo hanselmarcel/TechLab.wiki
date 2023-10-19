@@ -6,3 +6,4 @@
 * PowerAutomate
 * Taskplaner
 * PowerShell
+* AutoHotKey
