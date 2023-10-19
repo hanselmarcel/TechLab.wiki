@@ -8,3 +8,4 @@
 * PowerShell
 * AutoHotKey
 * Flaui3
+* MacroScheduler
