@@ -7,3 +7,4 @@
 * Taskplaner
 * PowerShell
 * AutoHotKey
+* Flaui3
