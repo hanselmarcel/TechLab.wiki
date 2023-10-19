@@ -9,3 +9,4 @@
 * AutoHotKey
 * Flaui3
 * MacroScheduler
+* DropIt
