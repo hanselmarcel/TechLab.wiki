@@ -1,12 +1,1 @@
-* Aborange Scheduler
-* Batchrun
-* AutoStarter
-* GhostMouse
-* Morning Coffee for Firefox
-* PowerAutomate
-* Taskplaner
-* PowerShell
-* AutoHotKey
-* Flaui3
-* MacroScheduler
-* DropIt
+[Windows Automatisierungen.xlsx](https://github.com/hanselmarcel/TechLab/files/13061683/Windows.Automatisierungen.xlsx)
