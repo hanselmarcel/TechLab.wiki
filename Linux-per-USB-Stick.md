@@ -22,9 +22,12 @@ Hier folgt eine kurze Anleitung, wie man Linux Ubuntu per Ventoy auf dem USB Sti
 1. Das USB Laufwerk Ventoy sollte danach unter den Laufwerken in einem File Explorer auftauchen.
 1. Lade dir die aktuellste Distribution von Ubuntu (ISO File) [hier](https://ubuntu.com/download/desktop) herunter. 
 1. Kopiere das ISO File auf den USB Stick in das Ventoy Laufwerk.
-1. Starte den Computer neu und drücke die Taste (je nach Computer anders, häufig DEL Taste oder F12), um ins Boot Menu zu kommen.
-1. Andere das Boot Menu so, dass der Computer über den USB Stick bootet.
-1. Speichere die Einstellungen und starte den Computer neu
+1. Starte den Computer neu und drücke die Taste (je nach Computer anders, häufig F12), um ins Boot Menu zu kommen.
+1. Wähle Booten über den USB Stick.
 1. Nach dem Booten über den Stick gelangst du in ein Menu, wo du die ISO Datei auswählen kannst.
-1. ...
+1. Danach "Boot in normal mode".
+1. Danach "Try or Install Ubuntu".
+1. Danach Sprache, Tastaturlayout etc. wählen.
+1. Achtung, bei Punkt "Ubuntu ausprobieren/installieren", kannst du wählen, ob du Ubuntu einfach nur mal ausprobieren möchtest, oder ob du Ubuntu auf deiner Festplate oder einem anderen Speichermedium installieren willst.
+1. Ich empfehle, Ubuntu zuerst mal auszuprobieren (Änderungen werden so aber nicht gespeichert). Falls du Ubuntu installieren willst, kannst du das auch dann per Console in Linux machen. Dann musst du aber ganz bewusst aufpassen, dass du beim Installieren nicht versehentlich dein anderes Betriebssystem überschreibst (Dual-Boot wählen oder anderes -> Partitionen erstellen). 
 
