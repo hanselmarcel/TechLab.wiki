@@ -24,10 +24,12 @@ Hier folgt eine kurze Anleitung, wie man Linux Ubuntu per Ventoy auf dem USB Sti
 1. Kopiere das ISO File auf den USB Stick in das Ventoy Laufwerk.
 1. Starte den Computer neu und drücke die Taste (je nach Computer anders, häufig F12), um ins Boot Menu zu kommen.
 1. Wähle Booten über den USB Stick.
-1. Nach dem Booten über den Stick gelangst du in ein Menu, wo du die ISO Datei auswählen kannst.
+1. Nach dem Booten über den Stick gelangst du in ein Menu, wo du die ISO Datei auswählen kannst (falls ein blauer Bildschirm kommt mit dem Error "Verification failed" -> folge dieser [Anleitung](https://www.ventoy.net/en/doc_secure.html)).
 1. Danach "Boot in normal mode".
 1. Danach "Try or Install Ubuntu".
 1. Danach Sprache, Tastaturlayout etc. wählen.
 1. Achtung, bei Punkt "Ubuntu ausprobieren/installieren", kannst du wählen, ob du Ubuntu einfach nur mal ausprobieren möchtest, oder ob du Ubuntu auf deiner Festplate oder einem anderen Speichermedium installieren willst.
 1. Ich empfehle, Ubuntu zuerst mal auszuprobieren (Änderungen werden so aber nicht gespeichert). Falls du Ubuntu installieren willst, kannst du das auch in Linux machen ("install Ubuntu"). Du musst aber aufpassen, dass du beim Installieren nicht versehentlich dein anderes Betriebssystem überschreibst (Dual-Boot wählen oder anderes -> eigene Partitionen erstellen). Mache zur Sicherheit immer ein Backup deiner Festplatte oder nutze eine externe leere Festplatte. 
 
+Falls du Ventoy mittels eine persistenten Instanz laufen lassen willst, du Änderungen auch ohne Installation von Linux gespeichert werden, empfehle ich dir folgendes Video: [How to Set Up a Persistent Multiboot Ventoy USB Drive: Step-by-Step Guide](https://youtu.be/vJ8TMSZwo0I?si=zIpmVTcpp8WgAxC1).
+Ich habe dazu aber keine guten Erfahrungen gemacht. Es hat zwar funktioniert, das Linux wurde aber extrem langsam und nach ein paar Mal starten hat der USB Stick nicht mehr korrekt funktioniert. (Günstige) USB Sticks sind wohl nicht so gut geeignet für eine Dauerbetrieb und haben oft sehr langsame Lese/Schreiberaten.
