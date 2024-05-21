@@ -29,5 +29,5 @@ Hier folgt eine kurze Anleitung, wie man Linux Ubuntu per Ventoy auf dem USB Sti
 1. Danach "Try or Install Ubuntu".
 1. Danach Sprache, Tastaturlayout etc. wählen.
 1. Achtung, bei Punkt "Ubuntu ausprobieren/installieren", kannst du wählen, ob du Ubuntu einfach nur mal ausprobieren möchtest, oder ob du Ubuntu auf deiner Festplate oder einem anderen Speichermedium installieren willst.
-1. Ich empfehle, Ubuntu zuerst mal auszuprobieren (Änderungen werden so aber nicht gespeichert). Falls du Ubuntu installieren willst, kannst du das auch dann per Console in Linux machen. Dann musst du aber ganz bewusst aufpassen, dass du beim Installieren nicht versehentlich dein anderes Betriebssystem überschreibst (Dual-Boot wählen oder anderes -> Partitionen erstellen). 
+1. Ich empfehle, Ubuntu zuerst mal auszuprobieren (Änderungen werden so aber nicht gespeichert). Falls du Ubuntu installieren willst, kannst du das auch in Linux machen ("install Ubuntu"). Du musst aber aufpassen, dass du beim Installieren nicht versehentlich dein anderes Betriebssystem überschreibst (Dual-Boot wählen oder anderes -> eigene Partitionen erstellen). Mache zur Sicherheit immer ein Backup deiner Festplatte oder nutze eine externe leere Festplatte. 
 
